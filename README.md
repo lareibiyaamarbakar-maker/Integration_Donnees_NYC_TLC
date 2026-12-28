@@ -129,32 +129,64 @@ Croissance après nettoyage : +21,89 %. Sans les positives signalées : +21,41 %
 Le dossier reference contient les résultats fournis initialement. Le dossier reference_paires contient les mesures de comparaison de la correction. Le dossier resultats contient les mesures produites sur la machine qui exécute les scripts.
 
 Dans sensibilite.csv, delta = sans − brut. Pour Q2, false désigne la semaine. Pour Q6, true désigne le périmètre MTA. Une sortie du top 10 ne signifie pas zéro course. EXCLU dans matrice_B8.csv indique un motif déjà écarté par la définition de l'indicateur. Pour HVFHV, total_negatif dans audit.json représente le tarif de base négatif. Les motifs de B peuvent se chevaucher.
+# Sections C et D : stratégie d'intégration et architecture
 
-## 6. Fichiers à conserver dans la version A/B
+Réalisé par Attouf Sara. Mesures du 27 décembre 2026, sur les fichiers complets de mai 2024 et mai 2025.
 
-- src/commun.py
-- src/etape1_telecharger.py
-- src/etape2_auditer.py
-- src/etape2b_impact.py
-- src/etape2c_complements_B.py
-- src/complement_AB.py
-- src/matrice_B8.py
-- src/verifier_mta.py
-- src/etape3_transformer.py (version corrigée, indispensable aux imports de B8 et au contrôle des paires)
-- src/verif_paires.py
-- config/config.yaml
-- docs/sources.csv, docs/zones_peage.csv et docs/schemas/A3_schema_conceptuel.png (mis à jour avec PK et FK)
-- sql/questions_A4_E5.sql (requêtes A4)
-- requirements.txt
-- data/raw/ et data/processed/ si les sorties de la transformation sont nécessaires
-- resultats/ et les résultats de référence A/B
-- rapport/Rapport_AB_NYC_TLC_GitHub.docx et rapport/Rapport_AB_NYC_TLC_GitHub.pdf (version personnelle)
-- README.md et run_all.py (lanceur limité à A/B)
+## Ce que contient cette partie
 
-Remplacer l’ancien run_all.py (qui appelait des scripts absents) par cette nouvelle version limitée à A/B. Conserver etape3_transformer.py dans sa version corrigée et verif_paires.py. Les autres membres pourront compléter le lanceur collectif lorsque leurs scripts seront disponibles. Si l’ancien run_ab.py existe, il n’est plus nécessaire pour exécuter les commandes de ce README.
+**Section C, stratégie d'intégration**
 
-## 7. Transmission et reproductibilité
+- C1 : modèle cible en étoile, une ligne par course, comparé à une table consolidée.
+- C2 : correspondance des champs Yellow et HVFHV pour les deux années.
+- C3 : sens des montants. La comparaison se fait sur le montant hors pourboire.
+- C4 : une règle pour chaque problème mesuré en section B, avec son effet et son contrôle.
+- C5 : variables dérivées (durée, vitesse, tranche horaire, borough, zone de péage).
+- C6 : trois niveaux de confiance géographique.
 
-Transmettre aux personnes responsables de C et E les mesures de B, les six questions A4 et la correction paire_opposee. Conserver les résultats d'exécution, les versions utilisées, les URL et les empreintes des sources. Déclarer l’aide de ChatGPT (GPT-6.2 pour cette révision, version initiale non consignée) et de Claude Opus 5.6 (version indiquée par le groupe) pour le code, la rédaction et la relecture. Préciser les vérifications réellement réalisées.
+**Section D, architecture**
 
-La réussite de ces commandes atteste du fonctionnement de l'audit et de la vérification des paires. Elle ne valide pas à elle seule la reproductibilité E1 du pipeline complet.
+- D1 : ELT avec Parquet et DuckDB, comparé à la virtualisation et à Polars.
+- D2 : traitement batch mensuel.
+- D3 : schéma du flux complet.
+- D4 : grille de compromis.
+- D5 : gouvernance et lignage d'une course réelle.
+
+## Fichiers
+
+| Fichier | Rôle |
+|---|---|
+| `rapport/Rapport_CD_NYC_TLC.pdf` et `.docx` | Rapport des sections C et D |
+| `src/mesures_C.py` | Calcule les mesures C1, C3, C4, C5 et C6 |
+| `src/mesures_D.py` | Calcule les mesures D1, D2, D4 et D5 |
+| `resultats/MESURES_C.md`, `resultats/mesures_C.json` | Résultats de la section C |
+| `resultats/MESURES_D.md`, `resultats/mesures_D.json` | Résultats de la section D |
+| `docs/schemas/C1_modele_cible.png` | Schéma du modèle cible |
+| `docs/schemas/D3_architecture.png` | Schéma de l'architecture |
+
+La transformation elle-même (`src/etape3_transformer.py`) était déjà dans le dépôt. Cette partie la mesure et la justifie.
+
+## Exécution
+
+Après l'installation décrite dans `README.md`, lancer dans cet ordre :
+
+```powershell
+.\.venv\Scripts\python.exe src\etape1_telecharger.py
+.\.venv\Scripts\python.exe src\etape3_transformer.py
+.\.venv\Scripts\python.exe src\mesures_C.py
+.\.venv\Scripts\python.exe src\mesures_D.py --avec-transformation
+```
+
+Les durées de D dépendent de l'ordinateur. Les effectifs, eux, doivent être identiques.
+
+## Résultats principaux
+
+| Mesure | Résultat |
+|---|---|
+| Lignes conservées | 49 949 411 sur 50 111 409 |
+| Lignes écartées | 161 998 (0,32 %) |
+| Contrôles après nettoyage | 5 contrôles, tous à 0 |
+| Étoile contre table consolidée | 2 290,0 Mo contre 2 433,5 Mo |
+| Durée de la transformation | 139,8 s |
+| Table transformée contre virtualisation | 1,9 à 53,3 fois plus rapide selon la question |
+| DuckDB contre Polars | 1,023 s contre 0,522 s sur la requête testée |
