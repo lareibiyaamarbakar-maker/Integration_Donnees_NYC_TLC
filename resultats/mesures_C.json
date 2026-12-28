@@ -1,0 +1,581 @@
+{
+  "C1": [
+    {
+      "etoile_mo": 2290.0,
+      "consolidee_mo": 2433.5,
+      "surcout_pct": 6.3
+    }
+  ],
+  "C3_pourboires": [
+    {
+      "annee": 2024,
+      "payment_type": 0,
+      "courses": 404666,
+      "avec_pourboire_pct": 14.53
+    },
+    {
+      "annee": 2024,
+      "payment_type": 1,
+      "courses": 2727878,
+      "avec_pourboire_pct": 94.45
+    },
+    {
+      "annee": 2024,
+      "payment_type": 2,
+      "courses": 502495,
+      "avec_pourboire_pct": 0.03
+    },
+    {
+      "annee": 2024,
+      "payment_type": 3,
+      "courses": 24494,
+      "avec_pourboire_pct": 0.54
+    },
+    {
+      "annee": 2024,
+      "payment_type": 4,
+      "courses": 64300,
+      "avec_pourboire_pct": 0.82
+    },
+    {
+      "annee": 2025,
+      "payment_type": 0,
+      "courses": 1196176,
+      "avec_pourboire_pct": 6.66
+    },
+    {
+      "annee": 2025,
+      "payment_type": 1,
+      "courses": 2842165,
+      "avec_pourboire_pct": 93.66
+    },
+    {
+      "annee": 2025,
+      "payment_type": 2,
+      "courses": 418529,
+      "avec_pourboire_pct": 0.04
+    },
+    {
+      "annee": 2025,
+      "payment_type": 3,
+      "courses": 29652,
+      "avec_pourboire_pct": 0.65
+    },
+    {
+      "annee": 2025,
+      "payment_type": 4,
+      "courses": 105323,
+      "avec_pourboire_pct": 0.47
+    }
+  ],
+  "C3_total_brut": [
+    {
+      "annee": 2024,
+      "controle_tarif": "exact",
+      "courses": 2612843,
+      "pct": 70.17
+    },
+    {
+      "annee": 2024,
+      "controle_tarif": "incoherent",
+      "courses": 7187,
+      "pct": 0.19
+    },
+    {
+      "annee": 2024,
+      "controle_tarif": "surcharge_absente",
+      "courses": 358185,
+      "pct": 9.62
+    },
+    {
+      "annee": 2024,
+      "controle_tarif": "surcharge_dans_extra",
+      "courses": 745618,
+      "pct": 20.02
+    },
+    {
+      "annee": 2025,
+      "controle_tarif": "exact",
+      "courses": 2927372,
+      "pct": 63.75
+    },
+    {
+      "annee": 2025,
+      "controle_tarif": "incoherent",
+      "courses": 232077,
+      "pct": 5.05
+    },
+    {
+      "annee": 2025,
+      "controle_tarif": "surcharge_absente",
+      "courses": 769786,
+      "pct": 16.76
+    },
+    {
+      "annee": 2025,
+      "controle_tarif": "surcharge_dans_extra",
+      "courses": 662610,
+      "pct": 14.43
+    }
+  ],
+  "C3_total_apres": [
+    {
+      "annee": 2024,
+      "controle_tarif": "exact",
+      "courses": 2563979,
+      "pct": 69.77
+    },
+    {
+      "annee": 2024,
+      "controle_tarif": "incoherent",
+      "courses": 6993,
+      "pct": 0.19
+    },
+    {
+      "annee": 2024,
+      "controle_tarif": "surcharge_absente",
+      "courses": 358176,
+      "pct": 9.75
+    },
+    {
+      "annee": 2024,
+      "controle_tarif": "surcharge_dans_extra",
+      "courses": 745618,
+      "pct": 20.29
+    },
+    {
+      "annee": 2025,
+      "controle_tarif": "exact",
+      "courses": 2835604,
+      "pct": 63.31
+    },
+    {
+      "annee": 2025,
+      "controle_tarif": "incoherent",
+      "courses": 229454,
+      "pct": 5.12
+    },
+    {
+      "annee": 2025,
+      "controle_tarif": "surcharge_absente",
+      "courses": 751508,
+      "pct": 16.78
+    },
+    {
+      "annee": 2025,
+      "controle_tarif": "surcharge_dans_extra",
+      "courses": 662610,
+      "pct": 14.79
+    }
+  ],
+  "C4_ecartees": [
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "decision": "gardee",
+      "lignes": 20704437,
+      "pct": 100.0
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "decision": "total_negatif",
+      "lignes": 101,
+      "pct": 0.0
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "decision": "gardee",
+      "lignes": 21091032,
+      "pct": 99.999
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "decision": "total_negatif",
+      "lignes": 161,
+      "pct": 0.001
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "decision": "duree_negative",
+      "lignes": 42,
+      "pct": 0.001
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "decision": "gardee",
+      "lignes": 3674766,
+      "pct": 98.682
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "decision": "hors_periode",
+      "lignes": 33,
+      "pct": 0.001
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "decision": "total_negatif",
+      "lignes": 48992,
+      "pct": 1.316
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "decision": "duree_negative",
+      "lignes": 101,
+      "pct": 0.002
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "decision": "gardee",
+      "lignes": 4479176,
+      "pct": 97.546
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "decision": "hors_periode",
+      "lignes": 24,
+      "pct": 0.001
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "decision": "total_negatif",
+      "lignes": 112544,
+      "pct": 2.451
+    }
+  ],
+  "C4_signalees": [
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "gardees": 20704437,
+      "duree_nulle_videe": 1,
+      "vitesse_sup_seuil": 21,
+      "distance_nulle": 2510,
+      "distance_sup_seuil": 71,
+      "tarif_negatif_total_positif": 165,
+      "code_0": 0,
+      "paire_opposee": 0,
+      "zones_264_265": 873271
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "gardees": 21091032,
+      "duree_nulle_videe": 5,
+      "vitesse_sup_seuil": 7,
+      "distance_nulle": 2780,
+      "distance_sup_seuil": 84,
+      "tarif_negatif_total_positif": 166,
+      "code_0": 0,
+      "paire_opposee": 0,
+      "zones_264_265": 974166
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "gardees": 3674766,
+      "duree_nulle_videe": 1104,
+      "vitesse_sup_seuil": 1152,
+      "distance_nulle": 45401,
+      "distance_sup_seuil": 118,
+      "tarif_negatif_total_positif": 11146,
+      "code_0": 404618,
+      "paire_opposee": 42606,
+      "zones_264_265": 38033
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "gardees": 4479176,
+      "duree_nulle_videe": 64167,
+      "vitesse_sup_seuil": 1239,
+      "distance_nulle": 130890,
+      "distance_sup_seuil": 297,
+      "tarif_negatif_total_positif": 213260,
+      "code_0": 1161684,
+      "paire_opposee": 69281,
+      "zones_264_265": 33509
+    }
+  ],
+  "C4_controles": [
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "totaux_negatifs": 0,
+      "durees_negatives": 0,
+      "hors_periode": 0,
+      "doublons": 0,
+      "durees_calculees_non_positives": 0
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "totaux_negatifs": 0,
+      "durees_negatives": 0,
+      "hors_periode": 0,
+      "doublons": 0,
+      "durees_calculees_non_positives": 0
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "totaux_negatifs": 0,
+      "durees_negatives": 0,
+      "hors_periode": 0,
+      "doublons": 0,
+      "durees_calculees_non_positives": 0
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "totaux_negatifs": 0,
+      "durees_negatives": 0,
+      "hors_periode": 0,
+      "doublons": 0,
+      "durees_calculees_non_positives": 0
+    }
+  ],
+  "C5": [
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "duree_pct": 100.0,
+      "duree_mediane_min": 16.85,
+      "vitesse_pct": 99.99,
+      "vitesse_mediane_mph": 11.26,
+      "vers_peage_pct": 23.31
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "duree_pct": 100.0,
+      "duree_mediane_min": 16.6,
+      "vitesse_pct": 99.99,
+      "vitesse_mediane_mph": 11.27,
+      "vers_peage_pct": 21.56
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "duree_pct": 99.94,
+      "duree_mediane_min": 13.37,
+      "vitesse_pct": 98.73,
+      "vitesse_mediane_mph": 9.15,
+      "vers_peage_pct": 55.59
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "duree_pct": 98.54,
+      "duree_mediane_min": 14.08,
+      "vitesse_pct": 95.65,
+      "vitesse_mediane_mph": 9.38,
+      "vers_peage_pct": 54.57
+    }
+  ],
+  "C5_tranches": [
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "tranche_horaire": "journee",
+      "pct": 27.12
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "tranche_horaire": "matin",
+      "pct": 17.09
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "tranche_horaire": "nuit",
+      "pct": 12.72
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "tranche_horaire": "soir",
+      "pct": 21.77
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "tranche_horaire": "soiree",
+      "pct": 21.29
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "tranche_horaire": "journee",
+      "pct": 27.48
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "tranche_horaire": "matin",
+      "pct": 16.71
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "tranche_horaire": "nuit",
+      "pct": 12.87
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "tranche_horaire": "soir",
+      "pct": 22.11
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "tranche_horaire": "soiree",
+      "pct": 20.83
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "tranche_horaire": "journee",
+      "pct": 32.32
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "tranche_horaire": "matin",
+      "pct": 12.65
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "tranche_horaire": "nuit",
+      "pct": 7.28
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "tranche_horaire": "soir",
+      "pct": 26.43
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "tranche_horaire": "soiree",
+      "pct": 21.32
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "tranche_horaire": "journee",
+      "pct": 30.37
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "tranche_horaire": "matin",
+      "pct": 12.26
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "tranche_horaire": "nuit",
+      "pct": 9.02
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "tranche_horaire": "soir",
+      "pct": 26.37
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "tranche_horaire": "soiree",
+      "pct": 21.99
+    }
+  ],
+  "C6": [
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "confiance_zone": "eleve",
+      "courses": 19831166,
+      "pct": 95.782
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "confiance_zone": "moyen",
+      "courses": 873271,
+      "pct": 4.218
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "confiance_zone": "eleve",
+      "courses": 20116866,
+      "pct": 95.381
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "confiance_zone": "moyen",
+      "courses": 974166,
+      "pct": 4.619
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "confiance_zone": "eleve",
+      "courses": 3636733,
+      "pct": 98.965
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "confiance_zone": "faible",
+      "courses": 22679,
+      "pct": 0.617
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "confiance_zone": "moyen",
+      "courses": 15354,
+      "pct": 0.418
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "confiance_zone": "eleve",
+      "courses": 4445667,
+      "pct": 99.252
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "confiance_zone": "faible",
+      "courses": 13782,
+      "pct": 0.308
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "confiance_zone": "moyen",
+      "courses": 19727,
+      "pct": 0.44
+    }
+  ]
+}
