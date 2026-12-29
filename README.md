@@ -258,7 +258,7 @@ Les fichiers sources, dates de téléchargement et empreintes sont consignés da
 
 Contributions documentées :
 
-- **Attouf Sara** — sections A et B.
+- **Bakar Lareibiya Amar** — sections A et B.
 - **Attouf Sara** — sections C et D.
 - **ACHRAF EL BOUMASHOULI** — sections E.
 - **GHIZLANE AFAILAL TREBAK** — sections F et G.
@@ -273,7 +273,7 @@ L'attribution A/B, les contributions individuelles et le journal hebdomadaire re
 - [ ] Annotation humaine indépendante et actualisation de F3–F5
 - [ ] Validation nominative des contributions et journal de bord
 
-L'IA générative a assisté la lecture, l'implémentation, les tests techniques et la rédaction. Les annotations simulées sont conservées séparément et ne remplacent pas la validation humaine.
+L'IA générative a assisté les tests techniques et la rédaction. Les annotations simulées sont conservées séparément et ne remplacent pas la validation humaine.
 
 ---
 
