@@ -1,0 +1,62 @@
+{
+  "volumes": [
+    {
+      "annee": 2024,
+      "gardees": 3674766,
+      "positives_a_verifier": 42606,
+      "sans_ces_courses": 3632160
+    },
+    {
+      "annee": 2025,
+      "gardees": 4479176,
+      "positives_a_verifier": 69281,
+      "sans_ces_courses": 4409895
+    }
+  ],
+  "paiements": [
+    {
+      "annee": 2024,
+      "mode_paiement": 4,
+      "courses": 25608
+    },
+    {
+      "annee": 2024,
+      "mode_paiement": 2,
+      "courses": 10337
+    },
+    {
+      "annee": 2024,
+      "mode_paiement": 3,
+      "courses": 6651
+    },
+    {
+      "annee": 2024,
+      "mode_paiement": 1,
+      "courses": 10
+    },
+    {
+      "annee": 2025,
+      "mode_paiement": 4,
+      "courses": 43637
+    },
+    {
+      "annee": 2025,
+      "mode_paiement": 2,
+      "courses": 16788
+    },
+    {
+      "annee": 2025,
+      "mode_paiement": 3,
+      "courses": 8830
+    },
+    {
+      "annee": 2025,
+      "mode_paiement": 1,
+      "courses": 26
+    }
+  ],
+  "evolution_pct": {
+    "gardees": 21.890101301688336,
+    "sans_ces_courses": 21.412465309898245
+  }
+}

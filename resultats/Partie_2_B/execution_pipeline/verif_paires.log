@@ -1,0 +1,15 @@
+ annee  gardees  positives_a_verifier  sans_ces_courses
+  2024  3674766                 42606           3632160
+  2025  4479176                 69281           4409895
+ annee  mode_paiement  courses
+  2024              4    25608
+  2024              2    10337
+  2024              3     6651
+  2024              1       10
+  2025              4    43637
+  2025              2    16788
+  2025              3     8830
+  2025              1       26
+Évolution gardees : +21.8901 %
+Évolution sans_ces_courses : +21.4125 %
+Résultats dans C:\Users\Mein_PC\Desktop\Integration_Donnees_NYC_TLCsss\resultats

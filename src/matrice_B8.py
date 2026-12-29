@@ -1,9 +1,10 @@
+from organisation_resultats import chemin_resultat
 from commun import RESULTATS
 import csv
-with open(RESULTATS/'sensibilite.csv',encoding='utf8') as f:
+with open(chemin_resultat(RESULTATS, 'sensibilite.csv'),encoding='utf8') as f:
     data=list(csv.DictReader(f))
 groupes=['total','false/18','237','Bronx','USD/mile','true']
-with open(RESULTATS/'matrice_B8.csv','w',encoding='utf8',newline='') as f:
+with open(chemin_resultat(RESULTATS, 'matrice_B8.csv'),'w',encoding='utf8',newline='') as f:
     w=csv.writer(f)
     w.writerow(['source','mois','exclusion','Q1_volume','Q2_semaine18','Q3_zone237','Q4_Bronx_min','Q5_USD_mile','Q6_CBD'])
     for cle in sorted({(r['source'],r['mois'],r['exclusion']) for r in data}):

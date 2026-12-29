@@ -1,0 +1,112 @@
+{
+  "version": "1.8.0",
+  "graine": 42,
+  "features": [
+    "duree_s",
+    "distance_miles",
+    "tarif_base",
+    "montant_hors_pourboire",
+    "vitesse",
+    "prix_mile",
+    "heure"
+  ],
+  "parametres": {
+    "n_estimators": 200,
+    "max_samples": 2048,
+    "contamination": 0.01,
+    "random_state": 42,
+    "n_jobs": 2
+  },
+  "modeles": [
+    {
+      "categorie": "yellow",
+      "n_train": 50000,
+      "n_candidats": 8000,
+      "temps_s": 1.1281226999708451,
+      "empreinte_entrainement": "d8f21267da9db30cf99d25acd2df6c571d70842470933f4e93d16e33a73527fa",
+      "taux_ia": 0.0095,
+      "taux_regle": 0.064625
+    },
+    {
+      "categorie": "hvfhv",
+      "n_train": 50000,
+      "n_candidats": 8000,
+      "temps_s": 1.2814764000358991,
+      "empreinte_entrainement": "bb32a32f1ff157978db5b004198d69affc0f6a1e7748151edea58b2da259f7dd",
+      "taux_ia": 0.00825,
+      "taux_regle": 0.000375
+    }
+  ],
+  "cas": 300,
+  "test_injection": [
+    {
+      "categorie": "yellow",
+      "n": 600,
+      "regles": {
+        "precision": 1.0,
+        "rappel": 0.6666666666666666,
+        "f1": 0.8,
+        "matrice": [
+          [
+            300,
+            0
+          ],
+          [
+            100,
+            200
+          ]
+        ]
+      },
+      "ia": {
+        "precision": 0.9901960784313726,
+        "rappel": 0.6733333333333333,
+        "f1": 0.8015873015873016,
+        "matrice": [
+          [
+            298,
+            2
+          ],
+          [
+            98,
+            202
+          ]
+        ]
+      }
+    },
+    {
+      "categorie": "hvfhv",
+      "n": 600,
+      "regles": {
+        "precision": 1.0,
+        "rappel": 0.6666666666666666,
+        "f1": 0.8,
+        "matrice": [
+          [
+            300,
+            0
+          ],
+          [
+            100,
+            200
+          ]
+        ]
+      },
+      "ia": {
+        "precision": 1.0,
+        "rappel": 0.6666666666666666,
+        "f1": 0.8,
+        "matrice": [
+          [
+            300,
+            0
+          ],
+          [
+            100,
+            200
+          ]
+        ]
+      }
+    }
+  ],
+  "statut": "annotation humaine en attente"
+}

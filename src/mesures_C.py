@@ -1,5 +1,6 @@
 """Section C : mesures pour C1, C3, C4, C5 et C6. A lancer apres etape3_transformer.py.
-Ne modifie ni les fichiers bruts ni fait_course. Sorties : resultats/mesures_C.json et MESURES_C.md"""
+Ne modifie ni les fichiers bruts ni fait_course. Sorties : resultats/Partie_3_C/mesures_C.json et MESURES_C.md"""
+from organisation_resultats import chemin_resultat
 import json
 import etape3_transformer as t3
 from commun import MOIS, RESULTATS, TRAITE, connexion, ecrire, fichier
@@ -58,7 +59,7 @@ mesurer("C3_total_apres", "C3. Yellow apres les regles : controle du total", """
     FROM n JOIN total USING (annee) ORDER BY annee, controle_tarif""")
 
 # C4 : lignes ecartees par motif, puis lignes gardees mais signalees
-bilan = RESULTATS / "bilan_regles.json"
+bilan = chemin_resultat(RESULTATS, 'bilan_regles.json')
 mesurer("C4_ecartees", "C4. Lignes gardees et ecartees par motif", f"""
     SELECT categorie, annee, decision, lignes,
         round(100.0 * lignes / sum(lignes) OVER (PARTITION BY categorie, annee), 3) AS pct
@@ -105,5 +106,5 @@ mesurer("C6", "C6. Confiance geographique", """
     ORDER BY categorie, annee, confiance_zone""")
 
 ecrire("mesures_C.json", res)
-(RESULTATS / "MESURES_C.md").write_text("\n".join(md), encoding="utf-8")
-print("\nTermine : resultats/MESURES_C.md")
+(chemin_resultat(RESULTATS, 'MESURES_C.md')).write_text("\n".join(md), encoding="utf-8")
+print("\nTermine : resultats/Partie_3_C/MESURES_C.md")

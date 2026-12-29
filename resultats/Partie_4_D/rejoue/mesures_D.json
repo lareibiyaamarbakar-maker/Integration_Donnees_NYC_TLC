@@ -1,0 +1,67 @@
+{
+  "D1_materialisee_virtualisee": [
+    {
+      "question": "Q1_volumes",
+      "materialisee_s": 0.031,
+      "virtualisee_s": 3.518,
+      "rapport": 113.5,
+      "resultats_identiques": true
+    },
+    {
+      "question": "Q3_departs",
+      "materialisee_s": 0.435,
+      "virtualisee_s": 4.509,
+      "rapport": 10.4,
+      "resultats_identiques": true
+    },
+    {
+      "question": "Q5_prix_mile",
+      "materialisee_s": 1.632,
+      "virtualisee_s": 4.499,
+      "rapport": 2.8,
+      "resultats_identiques": true
+    }
+  ],
+  "D1_duckdb_polars": {
+    "duckdb_s": 1.04,
+    "polars_s": 0.905,
+    "resultats_identiques": true
+  },
+  "D4_stockage": {
+    "brut_mo": 1156.4,
+    "traite_mo": 2293.3,
+    "memoire_max": "2.7 GiB"
+  },
+  "D5_lignage": {
+    "fichier": "yellow_tripdata_2025-05.parquet",
+    "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-05.parquet",
+    "sha256": "7ef46bcd0fceee7f8c0bb38a532be05bceefabb512d4bb0b32a7727dd862b15c",
+    "telecharge_le": "2026-12-28",
+    "valeurs_brutes": {
+      "VendorID": 7,
+      "tpep_pickup_datetime": "2025-05-08 19:42:05",
+      "tpep_dropoff_datetime": "2025-05-08 19:42:05",
+      "PULocationID": 229,
+      "DOLocationID": 13,
+      "trip_distance": 6.45,
+      "fare_amount": 31.7,
+      "tip_amount": 2.5,
+      "total_amount": 41.45,
+      "payment_type": 1
+    },
+    "valeurs_integrees": {
+      "id_course": 68316069052570,
+      "categorie": "yellow",
+      "annee": 2025,
+      "operateur": "7",
+      "depart_a": "2025-05-08 19:42:05",
+      "distance_miles": 6.45,
+      "montant_hors_pourboire": 38.95,
+      "duree_min": null,
+      "duree_fiable": false,
+      "confiance_zone": "eleve",
+      "paire_opposee": false,
+      "vers_zone_peage": true
+    }
+  }
+}

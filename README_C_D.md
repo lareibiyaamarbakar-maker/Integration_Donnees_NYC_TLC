@@ -28,8 +28,8 @@ Réalisé par Attouf Sara. Mesures du 27 décembre 2026, sur les fichiers comple
 | `rapport/Rapport_CD_NYC_TLC.pdf` et `.docx` | Rapport des sections C et D |
 | `src/mesures_C.py` | Calcule les mesures C1, C3, C4, C5 et C6 |
 | `src/mesures_D.py` | Calcule les mesures D1, D2, D4 et D5 |
-| `resultats/MESURES_C.md`, `resultats/mesures_C.json` | Résultats de la section C |
-| `resultats/MESURES_D.md`, `resultats/mesures_D.json` | Résultats de la section D |
+| `resultats/Partie_3_C/MESURES_C.md`, `resultats/Partie_3_C/mesures_C.json` | Résultats de la section C |
+| `resultats/Partie_4_D/MESURES_D.md`, `resultats/Partie_4_D/mesures_D.json` | Résultats de la section D |
 | `docs/schemas/C1_modele_cible.png` | Schéma du modèle cible |
 | `docs/schemas/D3_architecture.png` | Schéma de l'architecture |
 

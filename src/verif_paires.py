@@ -1,4 +1,5 @@
 """Contrôle du marquage Yellow et calcul de la sensibilité de Q1."""
+from organisation_resultats import chemin_resultat
 from commun import TRAITE, RESULTATS, connexion, ecrire
 
 def main():
@@ -37,8 +38,8 @@ def main():
                 print(f"Évolution {k} : {taux[k]:+.4f} %")
     ecrire('verification_paires.json', dict(volumes=volumes.to_dict('records'),
         paiements=modes.to_dict('records'), evolution_pct=taux))
-    volumes.to_csv(RESULTATS / 'paires_volumes.csv', index=False)
-    modes.to_csv(RESULTATS / 'paires_paiements.csv', index=False)
+    volumes.to_csv(chemin_resultat(RESULTATS, 'paires_volumes.csv'), index=False)
+    modes.to_csv(chemin_resultat(RESULTATS, 'paires_paiements.csv'), index=False)
     print('Résultats dans', RESULTATS)
 
 if __name__ == '__main__':

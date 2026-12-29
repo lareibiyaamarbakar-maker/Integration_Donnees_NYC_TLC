@@ -1,0 +1,51 @@
+{
+  "url": "https://www.nyc.gov/assets/tlc/downloads/csv/data_reports_monthly.csv",
+  "sha256": "47fa867bf3a72416b3eaca7770b44313fa5645fb5e8102f77f14c797c38ebf94",
+  "note": "Estimation mensuelle à partir des moyennes journalières arrondies; définitions et révisions potentiellement différentes.",
+  "resultats": [
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "jour_officiel": 118819,
+      "jours": 31,
+      "estimation_mois": 3683389,
+      "brut": 3723833,
+      "integre": 3674766,
+      "ecart_brut_pct": 1.098010554953599,
+      "ecart_integre_pct": -0.234105059226708
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "jour_officiel": 667886,
+      "jours": 31,
+      "estimation_mois": 20704466,
+      "brut": 20704538,
+      "integre": 20704437,
+      "ecart_brut_pct": 0.00034775106008133605,
+      "ecart_integre_pct": -0.0001400663992012774
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "jour_officiel": 146482,
+      "jours": 31,
+      "estimation_mois": 4540942,
+      "brut": 4591845,
+      "integre": 4479176,
+      "ecart_brut_pct": 1.1209788629760187,
+      "ecart_integre_pct": -1.3602023544894482
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "jour_officiel": 680359,
+      "jours": 31,
+      "estimation_mois": 21091129,
+      "brut": 21091193,
+      "integre": 21091032,
+      "ecart_brut_pct": 0.0003034451119265924,
+      "ecart_integre_pct": -0.0004599089977630477
+    }
+  ]
+}

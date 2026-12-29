@@ -1,6 +1,7 @@
 """Section D : mesures pour D1, D2, D4 et D5. A lancer apres etape3_transformer.py.
-Sorties : resultats/mesures_D.json et resultats/MESURES_D.md
+Sorties : resultats/Partie_4_D/mesures_D.json et resultats/Partie_4_D/MESURES_D.md
 Option --avec-transformation : relance aussi etape3 pour mesurer sa duree (quelques minutes)."""
+from organisation_resultats import chemin_resultat
 import csv, statistics, subprocess, sys, time
 import polars as pl
 import etape3_transformer as t3
@@ -103,5 +104,5 @@ for cle, val in res.items():
     else:
         md.append(str(val))
     md.append("")
-(RESULTATS / "MESURES_D.md").write_text("\n".join(md), encoding="utf-8")
+(chemin_resultat(RESULTATS, 'MESURES_D.md')).write_text("\n".join(md), encoding="utf-8")
 print("\n".join(md))

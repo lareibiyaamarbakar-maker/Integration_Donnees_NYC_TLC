@@ -1,0 +1,17 @@
+       niveau categorie  annee  groupes  groupes_a_risque  courses_a_risque  courses  pct_courses_a_risque
+   zone_heure     hvfhv   2024  7242471           6119606           9876215 20704437             47.700959
+   zone_heure     hvfhv   2025  7268981           6137845           9898914 21091032             46.934233
+   zone_heure    yellow   2024  1324918           1119870           1827438  3674766             49.729371
+   zone_heure    yellow   2025  1716795           1477870           2308401  4479176             51.536287
+ zone_tranche     hvfhv   2024  3189851           2208531           3826028 20704437             18.479266
+ zone_tranche     hvfhv   2025  3197076           2213346           3835281 21091032             18.184416
+ zone_tranche    yellow   2024   605292            423322            699827  3674766             19.044124
+ zone_tranche    yellow   2025   851024            638709            999016  4479176             22.303567
+    zone_jour     hvfhv   2024  1135946            623420           1169648 20704437              5.649263
+    zone_jour     hvfhv   2025  1137828            624345           1170468 21091032              5.549600
+    zone_jour    yellow   2024   257337            163217            254287  3674766              6.919815
+    zone_jour    yellow   2025   388446            272680            430133  4479176              9.602949
+borough_heure     hvfhv   2024    25602              3683              7506 20704437              0.036253
+borough_heure     hvfhv   2025    25650              3536              7142 21091032              0.033863
+borough_heure    yellow   2024    18556              6940             12820  3674766              0.348866
+borough_heure    yellow   2025    19421              6462             12240  4479176              0.273265

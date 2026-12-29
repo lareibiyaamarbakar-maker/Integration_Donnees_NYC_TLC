@@ -1,0 +1,1878 @@
+{
+  "Q1_volumes": [
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "courses": 20704437,
+      "hors_code_0": 20704437
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "courses": 21091032,
+      "hors_code_0": 21091032
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "courses": 3674766,
+      "hors_code_0": 3270148
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "courses": 4479176,
+      "hors_code_0": 3317492
+    }
+  ],
+  "Q2_heures": [
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 0,
+      "courses": 445233
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 1,
+      "courses": 273927
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 2,
+      "courses": 177220
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 3,
+      "courses": 146355
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 4,
+      "courses": 193946
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 5,
+      "courses": 284107
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 6,
+      "courses": 479880
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 7,
+      "courses": 761682
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 8,
+      "courses": 903916
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 9,
+      "courses": 768093
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 10,
+      "courses": 652853
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 11,
+      "courses": 607460
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 12,
+      "courses": 619890
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 13,
+      "courses": 645744
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 14,
+      "courses": 735679
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 15,
+      "courses": 747606
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 16,
+      "courses": 753807
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 17,
+      "courses": 835742
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 18,
+      "courses": 865322
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 19,
+      "courses": 820771
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 20,
+      "courses": 793153
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 21,
+      "courses": 824635
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 22,
+      "courses": 823082
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 23,
+      "courses": 726525
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 0,
+      "courses": 314337
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 1,
+      "courses": 248327
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 2,
+      "courses": 190100
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 3,
+      "courses": 146000
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 4,
+      "courses": 117405
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 5,
+      "courses": 97110
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 6,
+      "courses": 114317
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 7,
+      "courses": 136255
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 8,
+      "courses": 166296
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 9,
+      "courses": 207472
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 10,
+      "courses": 238219
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 11,
+      "courses": 253175
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 12,
+      "courses": 267117
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 13,
+      "courses": 271158
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 14,
+      "courses": 283668
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 15,
+      "courses": 293507
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 16,
+      "courses": 293182
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 17,
+      "courses": 302816
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 18,
+      "courses": 317186
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 19,
+      "courses": 318870
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 20,
+      "courses": 308293
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 21,
+      "courses": 313653
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 22,
+      "courses": 319845
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 23,
+      "courses": 299501
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 0,
+      "courses": 427646
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 1,
+      "courses": 265533
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 2,
+      "courses": 172575
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 3,
+      "courses": 143491
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 4,
+      "courses": 188268
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 5,
+      "courses": 275754
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 6,
+      "courses": 458174
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 7,
+      "courses": 707666
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 8,
+      "courses": 874250
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 9,
+      "courses": 773268
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 10,
+      "courses": 658574
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 11,
+      "courses": 619021
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 12,
+      "courses": 633425
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 13,
+      "courses": 656491
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 14,
+      "courses": 728362
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 15,
+      "courses": 735476
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 16,
+      "courses": 761422
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 17,
+      "courses": 843822
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 18,
+      "courses": 862657
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 19,
+      "courses": 818667
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 20,
+      "courses": 778338
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 21,
+      "courses": 774828
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 22,
+      "courses": 772516
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 23,
+      "courses": 681347
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 0,
+      "courses": 346084
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 1,
+      "courses": 276247
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 2,
+      "courses": 212842
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 3,
+      "courses": 161722
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 4,
+      "courses": 131999
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 5,
+      "courses": 113120
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 6,
+      "courses": 130223
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 7,
+      "courses": 155513
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 8,
+      "courses": 189816
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 9,
+      "courses": 234917
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 10,
+      "courses": 266997
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 11,
+      "courses": 279783
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 12,
+      "courses": 289937
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 13,
+      "courses": 297588
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 14,
+      "courses": 309522
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 15,
+      "courses": 320642
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 16,
+      "courses": 324194
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 17,
+      "courses": 342527
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 18,
+      "courses": 354998
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 19,
+      "courses": 354123
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 20,
+      "courses": 343644
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 21,
+      "courses": 346194
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 22,
+      "courses": 353979
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 23,
+      "courses": 342850
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 0,
+      "courses": 53747
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 1,
+      "courses": 25618
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 2,
+      "courses": 13304
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 3,
+      "courses": 8792
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 4,
+      "courses": 9898
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 5,
+      "courses": 18357
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 6,
+      "courses": 45576
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 7,
+      "courses": 96797
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 8,
+      "courses": 126805
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 9,
+      "courses": 127700
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 10,
+      "courses": 126272
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 11,
+      "courses": 131400
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 12,
+      "courses": 141215
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 13,
+      "courses": 146647
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 14,
+      "courses": 165086
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 15,
+      "courses": 170012
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 16,
+      "courses": 169670
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 17,
+      "courses": 194084
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 18,
+      "courses": 205659
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 19,
+      "courses": 174377
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 20,
+      "courses": 156469
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 21,
+      "courses": 172605
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 22,
+      "courses": 162169
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": false,
+      "heure": 23,
+      "courses": 119711
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 0,
+      "courses": 47248
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 1,
+      "courses": 35541
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 2,
+      "courses": 24507
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 3,
+      "courses": 15730
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 4,
+      "courses": 9875
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 5,
+      "courses": 4782
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 6,
+      "courses": 7977
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 7,
+      "courses": 12142
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 8,
+      "courses": 18797
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 9,
+      "courses": 29197
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 10,
+      "courses": 38513
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 11,
+      "courses": 46177
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 12,
+      "courses": 53034
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 13,
+      "courses": 55568
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 14,
+      "courses": 56741
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 15,
+      "courses": 56876
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 16,
+      "courses": 56630
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 17,
+      "courses": 57704
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 18,
+      "courses": 58662
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 19,
+      "courses": 54600
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 20,
+      "courses": 44486
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 21,
+      "courses": 43860
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 22,
+      "courses": 44810
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "week_end": true,
+      "heure": 23,
+      "courses": 39339
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 0,
+      "courses": 70809
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 1,
+      "courses": 35361
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 2,
+      "courses": 18699
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 3,
+      "courses": 12780
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 4,
+      "courses": 14473
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 5,
+      "courses": 25242
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 6,
+      "courses": 55678
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 7,
+      "courses": 110119
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 8,
+      "courses": 143591
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 9,
+      "courses": 141984
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 10,
+      "courses": 138850
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 11,
+      "courses": 142705
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 12,
+      "courses": 154876
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 13,
+      "courses": 161776
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 14,
+      "courses": 180944
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 15,
+      "courses": 191025
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 16,
+      "courses": 197791
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 17,
+      "courses": 228486
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 18,
+      "courses": 240268
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 19,
+      "courses": 203676
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 20,
+      "courses": 186769
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 21,
+      "courses": 195609
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 22,
+      "courses": 187974
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": false,
+      "heure": 23,
+      "courses": 145556
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 0,
+      "courses": 73126
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 1,
+      "courses": 58128
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 2,
+      "courses": 41288
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 3,
+      "courses": 26870
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 4,
+      "courses": 17502
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 5,
+      "courses": 9732
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 6,
+      "courses": 13245
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 7,
+      "courses": 17862
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 8,
+      "courses": 26705
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 9,
+      "courses": 39789
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 10,
+      "courses": 51450
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 11,
+      "courses": 59463
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 12,
+      "courses": 66349
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 13,
+      "courses": 69310
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 14,
+      "courses": 70880
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 15,
+      "courses": 72578
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 16,
+      "courses": 75569
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 17,
+      "courses": 80139
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 18,
+      "courses": 80827
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 19,
+      "courses": 74314
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 20,
+      "courses": 65897
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 21,
+      "courses": 65157
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 22,
+      "courses": 70779
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "week_end": true,
+      "heure": 23,
+      "courses": 67176
+    }
+  ],
+  "Q3_top_zones": [
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "zone_depart": 138,
+      "Zone": "LaGuardia Airport",
+      "departs": 434599
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "zone_depart": 132,
+      "Zone": "JFK Airport",
+      "departs": 395202
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "zone_depart": 61,
+      "Zone": "Crown Heights North",
+      "departs": 266834
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "zone_depart": 79,
+      "Zone": "East Village",
+      "departs": 266833
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "zone_depart": 230,
+      "Zone": "Times Sq/Theatre District",
+      "departs": 255151
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "zone_depart": 161,
+      "Zone": "Midtown Center",
+      "departs": 245638
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "zone_depart": 231,
+      "Zone": "TriBeCa/Civic Center",
+      "departs": 241462
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "zone_depart": 68,
+      "Zone": "East Chelsea",
+      "departs": 240179
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "zone_depart": 246,
+      "Zone": "West Chelsea/Hudson Yards",
+      "departs": 236861
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "zone_depart": 76,
+      "Zone": "East New York",
+      "departs": 220620
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "zone_depart": 138,
+      "Zone": "LaGuardia Airport",
+      "departs": 465315
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "zone_depart": 132,
+      "Zone": "JFK Airport",
+      "departs": 372485
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "zone_depart": 61,
+      "Zone": "Crown Heights North",
+      "departs": 268128
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "zone_depart": 79,
+      "Zone": "East Village",
+      "departs": 246878
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "zone_depart": 230,
+      "Zone": "Times Sq/Theatre District",
+      "departs": 246833
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "zone_depart": 161,
+      "Zone": "Midtown Center",
+      "departs": 239074
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "zone_depart": 37,
+      "Zone": "Bushwick South",
+      "departs": 235007
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "zone_depart": 231,
+      "Zone": "TriBeCa/Civic Center",
+      "departs": 230614
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "zone_depart": 76,
+      "Zone": "East New York",
+      "departs": 228593
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "zone_depart": 255,
+      "Zone": "Williamsburg (North Side)",
+      "departs": 218846
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "zone_depart": 237,
+      "Zone": "Upper East Side South",
+      "departs": 181572
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "zone_depart": 161,
+      "Zone": "Midtown Center",
+      "departs": 172348
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "zone_depart": 236,
+      "Zone": "Upper East Side North",
+      "departs": 166993
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "zone_depart": 132,
+      "Zone": "JFK Airport",
+      "departs": 161576
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "zone_depart": 138,
+      "Zone": "LaGuardia Airport",
+      "departs": 125390
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "zone_depart": 162,
+      "Zone": "Midtown East",
+      "departs": 123937
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "zone_depart": 142,
+      "Zone": "Lincoln Square East",
+      "departs": 123583
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "zone_depart": 230,
+      "Zone": "Times Sq/Theatre District",
+      "departs": 119691
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "zone_depart": 186,
+      "Zone": "Penn Station/Madison Sq West",
+      "departs": 112752
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "zone_depart": 163,
+      "Zone": "Midtown North",
+      "departs": 105811
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "zone_depart": 237,
+      "Zone": "Upper East Side South",
+      "departs": 203997
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "zone_depart": 161,
+      "Zone": "Midtown Center",
+      "departs": 181890
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "zone_depart": 132,
+      "Zone": "JFK Airport",
+      "departs": 181694
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "zone_depart": 236,
+      "Zone": "Upper East Side North",
+      "departs": 179847
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "zone_depart": 142,
+      "Zone": "Lincoln Square East",
+      "departs": 134773
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "zone_depart": 230,
+      "Zone": "Times Sq/Theatre District",
+      "departs": 133521
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "zone_depart": 162,
+      "Zone": "Midtown East",
+      "departs": 130566
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "zone_depart": 186,
+      "Zone": "Penn Station/Madison Sq West",
+      "departs": 127167
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "zone_depart": 138,
+      "Zone": "LaGuardia Airport",
+      "departs": 123084
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "zone_depart": 234,
+      "Zone": "Union Sq",
+      "departs": 117919
+    }
+  ],
+  "Q4_duree": [
+    {
+      "Borough": "Bronx",
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "duree_mediane_min": 14.4,
+      "courses": 2521796
+    },
+    {
+      "Borough": "Bronx",
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "duree_mediane_min": 14.3,
+      "courses": 2686023
+    },
+    {
+      "Borough": "Bronx",
+      "categorie": "yellow",
+      "annee": 2024,
+      "duree_mediane_min": 29.1,
+      "courses": 11827
+    },
+    {
+      "Borough": "Bronx",
+      "categorie": "yellow",
+      "annee": 2025,
+      "duree_mediane_min": 20.7,
+      "courses": 36607
+    },
+    {
+      "Borough": "Brooklyn",
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "duree_mediane_min": 16.1,
+      "courses": 5433423
+    },
+    {
+      "Borough": "Brooklyn",
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "duree_mediane_min": 15.8,
+      "courses": 5670136
+    },
+    {
+      "Borough": "Brooklyn",
+      "categorie": "yellow",
+      "annee": 2024,
+      "duree_mediane_min": 24.2,
+      "courses": 53311
+    },
+    {
+      "Borough": "Brooklyn",
+      "categorie": "yellow",
+      "annee": 2025,
+      "duree_mediane_min": 22.0,
+      "courses": 173183
+    },
+    {
+      "Borough": "EWR",
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "duree_mediane_min": 3.5,
+      "courses": 1
+    },
+    {
+      "Borough": "EWR",
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "duree_mediane_min": 4.1,
+      "courses": 1
+    },
+    {
+      "Borough": "EWR",
+      "categorie": "yellow",
+      "annee": 2024,
+      "duree_mediane_min": 0.1,
+      "courses": 577
+    },
+    {
+      "Borough": "EWR",
+      "categorie": "yellow",
+      "annee": 2025,
+      "duree_mediane_min": 0.1,
+      "courses": 517
+    },
+    {
+      "Borough": "Manhattan",
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "duree_mediane_min": 18.3,
+      "courses": 8116763
+    },
+    {
+      "Borough": "Manhattan",
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "duree_mediane_min": 18.2,
+      "courses": 7776277
+    },
+    {
+      "Borough": "Manhattan",
+      "categorie": "yellow",
+      "annee": 2024,
+      "duree_mediane_min": 12.3,
+      "courses": 3255760
+    },
+    {
+      "Borough": "Manhattan",
+      "categorie": "yellow",
+      "annee": 2025,
+      "duree_mediane_min": 12.9,
+      "courses": 3767737
+    },
+    {
+      "Borough": "Queens",
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "duree_mediane_min": 17.3,
+      "courses": 4329699
+    },
+    {
+      "Borough": "Queens",
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "duree_mediane_min": 16.9,
+      "courses": 4627143
+    },
+    {
+      "Borough": "Queens",
+      "categorie": "yellow",
+      "annee": 2024,
+      "duree_mediane_min": 36.1,
+      "courses": 337468
+    },
+    {
+      "Borough": "Queens",
+      "categorie": "yellow",
+      "annee": 2025,
+      "duree_mediane_min": 32.6,
+      "courses": 425993
+    },
+    {
+      "Borough": "Staten Island",
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "duree_mediane_min": 12.3,
+      "courses": 301892
+    },
+    {
+      "Borough": "Staten Island",
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "duree_mediane_min": 12.3,
+      "courses": 330579
+    },
+    {
+      "Borough": "Staten Island",
+      "categorie": "yellow",
+      "annee": 2024,
+      "duree_mediane_min": 21.8,
+      "courses": 167
+    },
+    {
+      "Borough": "Staten Island",
+      "categorie": "yellow",
+      "annee": 2025,
+      "duree_mediane_min": 22.7,
+      "courses": 466
+    }
+  ],
+  "Q5_prix_mile": [
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "dollars_par_mile": 7.43
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "dollars_par_mile": 7.6
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "dollars_par_mile": 10.21
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "dollars_par_mile": 10.13
+    }
+  ],
+  "Q6_peage": [
+    {
+      "categorie": "hvfhv",
+      "vers_zone_peage": false,
+      "courses_2024": 15006449,
+      "courses_2025": 15570950,
+      "evolution_pct": 3.8
+    },
+    {
+      "categorie": "hvfhv",
+      "vers_zone_peage": true,
+      "courses_2024": 4825291,
+      "courses_2025": 4546465,
+      "evolution_pct": -5.8
+    },
+    {
+      "categorie": "yellow",
+      "vers_zone_peage": false,
+      "courses_2024": 1599285,
+      "courses_2025": 2005551,
+      "evolution_pct": 25.4
+    },
+    {
+      "categorie": "yellow",
+      "vers_zone_peage": true,
+      "courses_2024": 2042838,
+      "courses_2025": 2444509,
+      "evolution_pct": 19.7
+    }
+  ]
+}

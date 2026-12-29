@@ -1,7 +1,8 @@
 """Etape 1 : telecharger les 5 fichiers, les verifier et noter leur origine."""
 import csv, datetime, hashlib, sys, urllib.error, urllib.request
 import pyarrow.parquet as pq
-from commun import BRUT, CFG, MOIS, RACINE
+from commun import BRUT, CFG, MOIS, RACINE, RESULTATS
+from organisation_resultats import chemin_resultat
 
 def sources():
     for cat in ("yellow", "fhvhv"):
@@ -40,9 +41,10 @@ def main():
         journal.append([nom, url, cible.stat().st_size, lignes, empreinte.hexdigest(),
                         datetime.date.today().isoformat()])
         print(f"OK {nom} : {lignes:,} lignes")
-    with open(RACINE / "docs/sources.csv", "w", newline="", encoding="utf-8") as f:
-        csv.writer(f).writerows(
-            [["fichier", "url", "octets", "lignes", "sha256", "date"], *journal])
+    for destination in (RACINE / "docs/sources.csv", chemin_resultat(RESULTATS,"sources.csv")):
+        with open(destination, "w", newline="", encoding="utf-8") as f:
+            csv.writer(f).writerows(
+                [["fichier", "url", "octets", "lignes", "sha256", "date"], *journal])
 
 if __name__ == "__main__":
     main()

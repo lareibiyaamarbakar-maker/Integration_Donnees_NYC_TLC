@@ -1,0 +1,17 @@
+categorie  annee       decision   lignes
+    hvfhv   2024         gardee 20704437
+    hvfhv   2024  total_negatif      101
+    hvfhv   2025         gardee 21091032
+    hvfhv   2025  total_negatif      161
+   yellow   2024 duree_negative       42
+   yellow   2024         gardee  3674766
+   yellow   2024   hors_periode       33
+   yellow   2024  total_negatif    48992
+   yellow   2025 duree_negative      101
+   yellow   2025         gardee  4479176
+   yellow   2025   hors_periode       24
+   yellow   2025  total_negatif   112544
+
+real	2m50.702s
+user	5m15.831s
+sys	2m54.916s
