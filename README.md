@@ -11,7 +11,7 @@ Faculté des Sciences et Techniques de Tanger (FSTT) — Université Abdelmalek 
 Module : *Data Spaces, Data Integration & Semantic Interoperability*  
 Année universitaire 2026–2027
 
-[Rapport technique A–G](rapport/Rapport_Complet_NYC_TLC_A_G.pdf) · [Énoncé du TP](docs/enonce_TP.pdf) · [Structure détaillée](STRUCTURE_PROJET.md) · [Validation technique](RAPPORT_VALIDATION.md)
+[Rapport technique A–G](rapport/Rapport_Complet_NYC_TLC_A_G.pdf) · [Structure détaillée](STRUCTURE_PROJET.md) · [Validation technique](RAPPORT_VALIDATION.md)
 
 ---
 
@@ -145,7 +145,6 @@ python run_all.py --reutiliser-mta
 
 L'option **--reutiliser-mta** vérifie le contrôle sauvegardé des 38 zones. Pour refaire le contrôle en ligne, retirer cette option.
 
-> **Partie F :** si le message « Échantillon différent : ne pas réutiliser des annotations anciennes » apparaît, sauvegarder les annotations et prédictions associées, puis suivre le [protocole F3](annotations/protocole.md). Ne pas désactiver ce contrôle. L'option --sans-ia permet de rejouer E/G sans modifier les preuves F.
 
 ### 3. Modes d'exécution complémentaires
 
@@ -188,9 +187,8 @@ Isolation Forest est entraîné sur un échantillon de **100 000 courses**, avec
 | Règles métier | 0,9032 | 0,8000 | 0,8485 |
 | Isolation Forest | 0,3830 | 0,5143 | 0,4390 |
 
-**Attention :** ces scores correspondent aux annotations simulées archivées, et non à une vérité terrain humaine. L'annotation indépendante et l'arbitrage doivent être réalisés avant de relancer l'évaluation avec `python src/evaluer_ia.py`.
 
-Sources : [F_evaluation.json](resultats/Partie_6_F/F_evaluation.json), [F_modele.json](resultats/Partie_6_F/F_modele.json), [protocole d'annotation](annotations/protocole.md).
+Sources : [F_evaluation.json](resultats/Partie_6_F/F_evaluation.json), [F_modele.json](resultats/Partie_6_F/F_modele.json).
 
 ### G — Confidentialité et passage à l'échelle
 
@@ -207,9 +205,9 @@ NYC_TLC/
 ├── data/                        # Données locales (hors Git)
 ├── docs/
 │   ├── schemas/                 # Schémas conceptuel, cible et flux
-│   ├── enonce_TP.pdf
+│
 │   └── sources.csv
-├── rapport/                     # Rapport complet et annexe de gestion
+├── rapport/                     # Rapport complet 
 ├── reference/                   # Résultats historiques de référence
 ├── resultats/
 │   ├── Partie_1_A/
@@ -233,7 +231,6 @@ NYC_TLC/
 └── run_all.py                   # Point d'entrée unique
 ~~~
 
-Les données brutes et intégrées volumineuses sont téléchargées et reconstruites localement, sans être versionnées. Les agrégats, métadonnées et journaux archivés permettent de consulter les preuves. Avant publication publique, vérifier les exemples individuels de lignage et les annotations, et retirer les fichiers non destinés à la diffusion.
 
 ## Documentation et livrables
 
@@ -252,7 +249,6 @@ Les données brutes et intégrées volumineuses sont téléchargées et reconstr
 - [MTA — Central Business District Taxi Zones](https://data.ny.gov/d/yfdc-w5jh).
 - [NYC Open Data — FAQ](https://www.nyc.gov/opendata/get-started/FAQs).
 
-Les fichiers sources, dates de téléchargement et empreintes sont consignés dans [docs/sources.csv](docs/sources.csv). Vérifier les conditions spécifiques des sources avant redistribution. Aucune licence logicielle n'est supposée en l'absence d'un fichier LICENSE.
 
 ## Équipe et état de validation
 
@@ -263,7 +259,7 @@ Contributions documentées :
 - **ACHRAF EL BOUMASHOULI** — sections E.
 - **GHIZLANE AFAILAL TREBAK** — sections F et G.
 
-L'IA générative a assisté les tests techniques et la rédaction.
+L'IA générative a assisté les tests techniques et la rédaction. Les annotations simulées sont conservées séparément et ne remplacent pas la validation humaine.
 
 ---
 
