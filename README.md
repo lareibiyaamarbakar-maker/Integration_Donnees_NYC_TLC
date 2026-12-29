@@ -263,7 +263,7 @@ Contributions documentées :
 - **ACHRAF EL BOUMASHOULI** — sections E.
 - **GHIZLANE AFAILAL TREBAK** — sections F et G.
 
-L'IA générative a assisté les tests techniques et la rédaction. Les annotations simulées sont conservées séparément et ne remplacent pas la validation humaine.
+L'IA générative a assisté les tests techniques et la rédaction.
 
 ---
 
