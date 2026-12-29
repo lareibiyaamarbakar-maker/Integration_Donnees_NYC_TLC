@@ -1,0 +1,557 @@
+categorie,annee,borough_depart,borough_arrivee,tranche_horaire,courses
+hvfhv,2024,Bronx,Bronx,journee,523900
+hvfhv,2024,Bronx,Bronx,matin,396905
+hvfhv,2024,Bronx,Bronx,nuit,194433
+hvfhv,2024,Bronx,Bronx,soir,394096
+hvfhv,2024,Bronx,Bronx,soiree,330252
+hvfhv,2024,Bronx,Brooklyn,journee,7589
+hvfhv,2024,Bronx,Brooklyn,matin,5671
+hvfhv,2024,Bronx,Brooklyn,nuit,5244
+hvfhv,2024,Bronx,Brooklyn,soir,5740
+hvfhv,2024,Bronx,Brooklyn,soiree,7479
+hvfhv,2024,Bronx,EWR,journee,481
+hvfhv,2024,Bronx,EWR,matin,368
+hvfhv,2024,Bronx,EWR,nuit,458
+hvfhv,2024,Bronx,EWR,soir,287
+hvfhv,2024,Bronx,EWR,soiree,53
+hvfhv,2024,Bronx,Manhattan,journee,111088
+hvfhv,2024,Bronx,Manhattan,matin,103845
+hvfhv,2024,Bronx,Manhattan,nuit,52816
+hvfhv,2024,Bronx,Manhattan,soir,75225
+hvfhv,2024,Bronx,Manhattan,soiree,74364
+hvfhv,2024,Bronx,Queens,journee,24593
+hvfhv,2024,Bronx,Queens,matin,19433
+hvfhv,2024,Bronx,Queens,nuit,18899
+hvfhv,2024,Bronx,Queens,soir,15977
+hvfhv,2024,Bronx,Queens,soiree,14550
+hvfhv,2024,Bronx,Staten Island,journee,163
+hvfhv,2024,Bronx,Staten Island,matin,104
+hvfhv,2024,Bronx,Staten Island,nuit,101
+hvfhv,2024,Bronx,Staten Island,soir,129
+hvfhv,2024,Bronx,Staten Island,soiree,157
+hvfhv,2024,Brooklyn,Bronx,journee,6252
+hvfhv,2024,Brooklyn,Bronx,matin,5362
+hvfhv,2024,Brooklyn,Bronx,nuit,8370
+hvfhv,2024,Brooklyn,Bronx,soir,4994
+hvfhv,2024,Brooklyn,Bronx,soiree,9137
+hvfhv,2024,Brooklyn,Brooklyn,journee,1121101
+hvfhv,2024,Brooklyn,Brooklyn,matin,665557
+hvfhv,2024,Brooklyn,Brooklyn,nuit,483570
+hvfhv,2024,Brooklyn,Brooklyn,soir,935401
+hvfhv,2024,Brooklyn,Brooklyn,soiree,875107
+hvfhv,2024,Brooklyn,EWR,journee,6403
+hvfhv,2024,Brooklyn,EWR,matin,4437
+hvfhv,2024,Brooklyn,EWR,nuit,3569
+hvfhv,2024,Brooklyn,EWR,soir,2789
+hvfhv,2024,Brooklyn,EWR,soiree,498
+hvfhv,2024,Brooklyn,Manhattan,journee,146643
+hvfhv,2024,Brooklyn,Manhattan,matin,124396
+hvfhv,2024,Brooklyn,Manhattan,nuit,101139
+hvfhv,2024,Brooklyn,Manhattan,soir,110098
+hvfhv,2024,Brooklyn,Manhattan,soiree,140366
+hvfhv,2024,Brooklyn,Queens,journee,153248
+hvfhv,2024,Brooklyn,Queens,matin,113067
+hvfhv,2024,Brooklyn,Queens,nuit,122238
+hvfhv,2024,Brooklyn,Queens,soir,107893
+hvfhv,2024,Brooklyn,Queens,soiree,105954
+hvfhv,2024,Brooklyn,Staten Island,journee,5555
+hvfhv,2024,Brooklyn,Staten Island,matin,3233
+hvfhv,2024,Brooklyn,Staten Island,nuit,2887
+hvfhv,2024,Brooklyn,Staten Island,soir,4066
+hvfhv,2024,Brooklyn,Staten Island,soiree,4109
+hvfhv,2024,Manhattan,Bronx,journee,92622
+hvfhv,2024,Manhattan,Bronx,matin,68151
+hvfhv,2024,Manhattan,Bronx,nuit,78053
+hvfhv,2024,Manhattan,Bronx,soir,89320
+hvfhv,2024,Manhattan,Bronx,soiree,118069
+hvfhv,2024,Manhattan,Brooklyn,journee,130071
+hvfhv,2024,Manhattan,Brooklyn,matin,50337
+hvfhv,2024,Manhattan,Brooklyn,nuit,152778
+hvfhv,2024,Manhattan,Brooklyn,soir,144947
+hvfhv,2024,Manhattan,Brooklyn,soiree,242427
+hvfhv,2024,Manhattan,EWR,journee,52703
+hvfhv,2024,Manhattan,EWR,matin,30317
+hvfhv,2024,Manhattan,EWR,nuit,18570
+hvfhv,2024,Manhattan,EWR,soir,22896
+hvfhv,2024,Manhattan,EWR,soiree,2859
+hvfhv,2024,Manhattan,Manhattan,journee,1537442
+hvfhv,2024,Manhattan,Manhattan,matin,849441
+hvfhv,2024,Manhattan,Manhattan,nuit,572288
+hvfhv,2024,Manhattan,Manhattan,soir,1356709
+hvfhv,2024,Manhattan,Manhattan,soiree,1267494
+hvfhv,2024,Manhattan,Queens,journee,240398
+hvfhv,2024,Manhattan,Queens,matin,148923
+hvfhv,2024,Manhattan,Queens,nuit,161024
+hvfhv,2024,Manhattan,Queens,soir,144090
+hvfhv,2024,Manhattan,Queens,soiree,132280
+hvfhv,2024,Manhattan,Staten Island,journee,2137
+hvfhv,2024,Manhattan,Staten Island,matin,904
+hvfhv,2024,Manhattan,Staten Island,nuit,2211
+hvfhv,2024,Manhattan,Staten Island,soir,1747
+hvfhv,2024,Manhattan,Staten Island,soiree,3574
+hvfhv,2024,Queens,Bronx,journee,19967
+hvfhv,2024,Queens,Bronx,matin,15053
+hvfhv,2024,Queens,Bronx,nuit,15051
+hvfhv,2024,Queens,Bronx,soir,16698
+hvfhv,2024,Queens,Bronx,soiree,20795
+hvfhv,2024,Queens,Brooklyn,journee,131378
+hvfhv,2024,Queens,Brooklyn,matin,79476
+hvfhv,2024,Queens,Brooklyn,nuit,76991
+hvfhv,2024,Queens,Brooklyn,soir,115747
+hvfhv,2024,Queens,Brooklyn,soiree,132366
+hvfhv,2024,Queens,EWR,journee,1658
+hvfhv,2024,Queens,EWR,matin,902
+hvfhv,2024,Queens,EWR,nuit,1021
+hvfhv,2024,Queens,EWR,soir,857
+hvfhv,2024,Queens,EWR,soiree,337
+hvfhv,2024,Queens,Manhattan,journee,190235
+hvfhv,2024,Queens,Manhattan,matin,115925
+hvfhv,2024,Queens,Manhattan,nuit,71193
+hvfhv,2024,Queens,Manhattan,soir,135407
+hvfhv,2024,Queens,Manhattan,soiree,144936
+hvfhv,2024,Queens,Queens,journee,805649
+hvfhv,2024,Queens,Queens,matin,555585
+hvfhv,2024,Queens,Queens,nuit,341871
+hvfhv,2024,Queens,Queens,soir,589456
+hvfhv,2024,Queens,Queens,soiree,476988
+hvfhv,2024,Queens,Staten Island,journee,910
+hvfhv,2024,Queens,Staten Island,matin,513
+hvfhv,2024,Queens,Staten Island,nuit,567
+hvfhv,2024,Queens,Staten Island,soir,747
+hvfhv,2024,Queens,Staten Island,soiree,929
+hvfhv,2024,Staten Island,Bronx,journee,182
+hvfhv,2024,Staten Island,Bronx,matin,122
+hvfhv,2024,Staten Island,Bronx,nuit,114
+hvfhv,2024,Staten Island,Bronx,soir,121
+hvfhv,2024,Staten Island,Bronx,soiree,151
+hvfhv,2024,Staten Island,Brooklyn,journee,6028
+hvfhv,2024,Staten Island,Brooklyn,matin,4301
+hvfhv,2024,Staten Island,Brooklyn,nuit,2173
+hvfhv,2024,Staten Island,Brooklyn,soir,4404
+hvfhv,2024,Staten Island,Brooklyn,soiree,4253
+hvfhv,2024,Staten Island,EWR,journee,1304
+hvfhv,2024,Staten Island,EWR,matin,1285
+hvfhv,2024,Staten Island,EWR,nuit,1218
+hvfhv,2024,Staten Island,EWR,soir,621
+hvfhv,2024,Staten Island,EWR,soiree,83
+hvfhv,2024,Staten Island,Manhattan,journee,2194
+hvfhv,2024,Staten Island,Manhattan,matin,1851
+hvfhv,2024,Staten Island,Manhattan,nuit,713
+hvfhv,2024,Staten Island,Manhattan,soir,1497
+hvfhv,2024,Staten Island,Manhattan,soiree,1249
+hvfhv,2024,Staten Island,Queens,journee,1084
+hvfhv,2024,Staten Island,Queens,matin,753
+hvfhv,2024,Staten Island,Queens,nuit,877
+hvfhv,2024,Staten Island,Queens,soir,604
+hvfhv,2024,Staten Island,Queens,soiree,594
+hvfhv,2024,Staten Island,Staten Island,journee,83160
+hvfhv,2024,Staten Island,Staten Island,matin,55879
+hvfhv,2024,Staten Island,Staten Island,nuit,22706
+hvfhv,2024,Staten Island,Staten Island,soir,57837
+hvfhv,2024,Staten Island,Staten Island,soiree,37978
+hvfhv,2025,Bronx,Bronx,journee,567969
+hvfhv,2025,Bronx,Bronx,matin,408625
+hvfhv,2025,Bronx,Bronx,nuit,211579
+hvfhv,2025,Bronx,Bronx,soir,428289
+hvfhv,2025,Bronx,Bronx,soiree,349179
+hvfhv,2025,Bronx,Brooklyn,journee,7966
+hvfhv,2025,Bronx,Brooklyn,matin,5923
+hvfhv,2025,Bronx,Brooklyn,nuit,5348
+hvfhv,2025,Bronx,Brooklyn,soir,6076
+hvfhv,2025,Bronx,Brooklyn,soiree,7740
+hvfhv,2025,Bronx,EWR,journee,414
+hvfhv,2025,Bronx,EWR,matin,303
+hvfhv,2025,Bronx,EWR,nuit,368
+hvfhv,2025,Bronx,EWR,soir,231
+hvfhv,2025,Bronx,EWR,soiree,50
+hvfhv,2025,Bronx,Manhattan,journee,115299
+hvfhv,2025,Bronx,Manhattan,matin,103732
+hvfhv,2025,Bronx,Manhattan,nuit,52643
+hvfhv,2025,Bronx,Manhattan,soir,77864
+hvfhv,2025,Bronx,Manhattan,soiree,76836
+hvfhv,2025,Bronx,Queens,journee,25595
+hvfhv,2025,Bronx,Queens,matin,19782
+hvfhv,2025,Bronx,Queens,nuit,19926
+hvfhv,2025,Bronx,Queens,soir,16734
+hvfhv,2025,Bronx,Queens,soiree,15648
+hvfhv,2025,Bronx,Staten Island,journee,164
+hvfhv,2025,Bronx,Staten Island,matin,115
+hvfhv,2025,Bronx,Staten Island,nuit,115
+hvfhv,2025,Bronx,Staten Island,soir,120
+hvfhv,2025,Bronx,Staten Island,soiree,165
+hvfhv,2025,Brooklyn,Bronx,journee,6364
+hvfhv,2025,Brooklyn,Bronx,matin,4944
+hvfhv,2025,Brooklyn,Bronx,nuit,8337
+hvfhv,2025,Brooklyn,Bronx,soir,5138
+hvfhv,2025,Brooklyn,Bronx,soiree,9018
+hvfhv,2025,Brooklyn,Brooklyn,journee,1193272
+hvfhv,2025,Brooklyn,Brooklyn,matin,658942
+hvfhv,2025,Brooklyn,Brooklyn,nuit,514012
+hvfhv,2025,Brooklyn,Brooklyn,soir,1018434
+hvfhv,2025,Brooklyn,Brooklyn,soiree,910309
+hvfhv,2025,Brooklyn,EWR,journee,5437
+hvfhv,2025,Brooklyn,EWR,matin,3826
+hvfhv,2025,Brooklyn,EWR,nuit,3130
+hvfhv,2025,Brooklyn,EWR,soir,2553
+hvfhv,2025,Brooklyn,EWR,soiree,539
+hvfhv,2025,Brooklyn,Manhattan,journee,150016
+hvfhv,2025,Brooklyn,Manhattan,matin,122281
+hvfhv,2025,Brooklyn,Manhattan,nuit,97033
+hvfhv,2025,Brooklyn,Manhattan,soir,118986
+hvfhv,2025,Brooklyn,Manhattan,soiree,138200
+hvfhv,2025,Brooklyn,Queens,journee,155273
+hvfhv,2025,Brooklyn,Queens,matin,111938
+hvfhv,2025,Brooklyn,Queens,nuit,128675
+hvfhv,2025,Brooklyn,Queens,soir,111813
+hvfhv,2025,Brooklyn,Queens,soiree,109680
+hvfhv,2025,Brooklyn,Staten Island,journee,5923
+hvfhv,2025,Brooklyn,Staten Island,matin,3133
+hvfhv,2025,Brooklyn,Staten Island,nuit,2856
+hvfhv,2025,Brooklyn,Staten Island,soir,4154
+hvfhv,2025,Brooklyn,Staten Island,soiree,4129
+hvfhv,2025,Manhattan,Bronx,journee,96266
+hvfhv,2025,Manhattan,Bronx,matin,66494
+hvfhv,2025,Manhattan,Bronx,nuit,81921
+hvfhv,2025,Manhattan,Bronx,soir,91263
+hvfhv,2025,Manhattan,Bronx,soiree,116154
+hvfhv,2025,Manhattan,Brooklyn,journee,131469
+hvfhv,2025,Manhattan,Brooklyn,matin,47647
+hvfhv,2025,Manhattan,Brooklyn,nuit,155458
+hvfhv,2025,Manhattan,Brooklyn,soir,153473
+hvfhv,2025,Manhattan,Brooklyn,soiree,237095
+hvfhv,2025,Manhattan,EWR,journee,41513
+hvfhv,2025,Manhattan,EWR,matin,23169
+hvfhv,2025,Manhattan,EWR,nuit,16863
+hvfhv,2025,Manhattan,EWR,soir,19458
+hvfhv,2025,Manhattan,EWR,soiree,3202
+hvfhv,2025,Manhattan,Manhattan,journee,1468778
+hvfhv,2025,Manhattan,Manhattan,matin,790382
+hvfhv,2025,Manhattan,Manhattan,nuit,525199
+hvfhv,2025,Manhattan,Manhattan,soir,1269100
+hvfhv,2025,Manhattan,Manhattan,soiree,1140939
+hvfhv,2025,Manhattan,Queens,journee,249600
+hvfhv,2025,Manhattan,Queens,matin,153013
+hvfhv,2025,Manhattan,Queens,nuit,169667
+hvfhv,2025,Manhattan,Queens,soir,149523
+hvfhv,2025,Manhattan,Queens,soiree,135530
+hvfhv,2025,Manhattan,Staten Island,journee,2060
+hvfhv,2025,Manhattan,Staten Island,matin,918
+hvfhv,2025,Manhattan,Staten Island,nuit,2356
+hvfhv,2025,Manhattan,Staten Island,soir,1829
+hvfhv,2025,Manhattan,Staten Island,soiree,3296
+hvfhv,2025,Queens,Bronx,journee,20869
+hvfhv,2025,Queens,Bronx,matin,15007
+hvfhv,2025,Queens,Bronx,nuit,16160
+hvfhv,2025,Queens,Bronx,soir,17419
+hvfhv,2025,Queens,Bronx,soiree,21414
+hvfhv,2025,Queens,Brooklyn,journee,133546
+hvfhv,2025,Queens,Brooklyn,matin,81400
+hvfhv,2025,Queens,Brooklyn,nuit,81648
+hvfhv,2025,Queens,Brooklyn,soir,119932
+hvfhv,2025,Queens,Brooklyn,soiree,134227
+hvfhv,2025,Queens,EWR,journee,1769
+hvfhv,2025,Queens,EWR,matin,967
+hvfhv,2025,Queens,EWR,nuit,967
+hvfhv,2025,Queens,EWR,soir,982
+hvfhv,2025,Queens,EWR,soiree,504
+hvfhv,2025,Queens,Manhattan,journee,196891
+hvfhv,2025,Queens,Manhattan,matin,117793
+hvfhv,2025,Queens,Manhattan,nuit,75034
+hvfhv,2025,Queens,Manhattan,soir,138630
+hvfhv,2025,Queens,Manhattan,soiree,145191
+hvfhv,2025,Queens,Queens,journee,875560
+hvfhv,2025,Queens,Queens,matin,586452
+hvfhv,2025,Queens,Queens,nuit,376892
+hvfhv,2025,Queens,Queens,soir,642915
+hvfhv,2025,Queens,Queens,soiree,510489
+hvfhv,2025,Queens,Staten Island,journee,1068
+hvfhv,2025,Queens,Staten Island,matin,599
+hvfhv,2025,Queens,Staten Island,nuit,685
+hvfhv,2025,Queens,Staten Island,soir,909
+hvfhv,2025,Queens,Staten Island,soiree,1106
+hvfhv,2025,Staten Island,Bronx,journee,193
+hvfhv,2025,Staten Island,Bronx,matin,111
+hvfhv,2025,Staten Island,Bronx,nuit,152
+hvfhv,2025,Staten Island,Bronx,soir,141
+hvfhv,2025,Staten Island,Bronx,soiree,166
+hvfhv,2025,Staten Island,Brooklyn,journee,6703
+hvfhv,2025,Staten Island,Brooklyn,matin,4755
+hvfhv,2025,Staten Island,Brooklyn,nuit,2413
+hvfhv,2025,Staten Island,Brooklyn,soir,5353
+hvfhv,2025,Staten Island,Brooklyn,soiree,4581
+hvfhv,2025,Staten Island,EWR,journee,1157
+hvfhv,2025,Staten Island,EWR,matin,1139
+hvfhv,2025,Staten Island,EWR,nuit,1260
+hvfhv,2025,Staten Island,EWR,soir,589
+hvfhv,2025,Staten Island,EWR,soiree,100
+hvfhv,2025,Staten Island,Manhattan,journee,2267
+hvfhv,2025,Staten Island,Manhattan,matin,1808
+hvfhv,2025,Staten Island,Manhattan,nuit,719
+hvfhv,2025,Staten Island,Manhattan,soir,1632
+hvfhv,2025,Staten Island,Manhattan,soiree,1370
+hvfhv,2025,Staten Island,Queens,journee,1303
+hvfhv,2025,Staten Island,Queens,matin,893
+hvfhv,2025,Staten Island,Queens,nuit,1166
+hvfhv,2025,Staten Island,Queens,soir,776
+hvfhv,2025,Staten Island,Queens,soiree,587
+hvfhv,2025,Staten Island,Staten Island,journee,93479
+hvfhv,2025,Staten Island,Staten Island,matin,59688
+hvfhv,2025,Staten Island,Staten Island,nuit,24273
+hvfhv,2025,Staten Island,Staten Island,soir,64030
+hvfhv,2025,Staten Island,Staten Island,soiree,40258
+yellow,2024,Bronx,Bronx,journee,1209
+yellow,2024,Bronx,Bronx,matin,1084
+yellow,2024,Bronx,Bronx,nuit,497
+yellow,2024,Bronx,Bronx,soir,716
+yellow,2024,Bronx,Bronx,soiree,740
+yellow,2024,Bronx,Brooklyn,journee,391
+yellow,2024,Bronx,Brooklyn,matin,296
+yellow,2024,Bronx,Brooklyn,nuit,82
+yellow,2024,Bronx,Brooklyn,soir,173
+yellow,2024,Bronx,Brooklyn,soiree,81
+yellow,2024,Bronx,Manhattan,journee,1800
+yellow,2024,Bronx,Manhattan,matin,2012
+yellow,2024,Bronx,Manhattan,nuit,572
+yellow,2024,Bronx,Manhattan,soir,612
+yellow,2024,Bronx,Manhattan,soiree,406
+yellow,2024,Bronx,Queens,journee,386
+yellow,2024,Bronx,Queens,matin,302
+yellow,2024,Bronx,Queens,nuit,159
+yellow,2024,Bronx,Queens,soir,161
+yellow,2024,Bronx,Queens,soiree,98
+yellow,2024,Brooklyn,Bronx,journee,374
+yellow,2024,Brooklyn,Bronx,matin,225
+yellow,2024,Brooklyn,Bronx,nuit,143
+yellow,2024,Brooklyn,Bronx,soir,145
+yellow,2024,Brooklyn,Bronx,soiree,118
+yellow,2024,Brooklyn,Brooklyn,journee,8872
+yellow,2024,Brooklyn,Brooklyn,matin,6086
+yellow,2024,Brooklyn,Brooklyn,nuit,3390
+yellow,2024,Brooklyn,Brooklyn,soir,4676
+yellow,2024,Brooklyn,Brooklyn,soiree,5210
+yellow,2024,Brooklyn,EWR,journee,22
+yellow,2024,Brooklyn,EWR,matin,29
+yellow,2024,Brooklyn,EWR,nuit,6
+yellow,2024,Brooklyn,EWR,soir,6
+yellow,2024,Brooklyn,Manhattan,journee,4112
+yellow,2024,Brooklyn,Manhattan,matin,5005
+yellow,2024,Brooklyn,Manhattan,nuit,2722
+yellow,2024,Brooklyn,Manhattan,soir,2099
+yellow,2024,Brooklyn,Manhattan,soiree,3460
+yellow,2024,Brooklyn,Queens,journee,2069
+yellow,2024,Brooklyn,Queens,matin,1353
+yellow,2024,Brooklyn,Queens,nuit,1070
+yellow,2024,Brooklyn,Queens,soir,945
+yellow,2024,Brooklyn,Queens,soiree,1027
+yellow,2024,Brooklyn,Staten Island,matin,8
+yellow,2024,Brooklyn,Staten Island,nuit,45
+yellow,2024,Brooklyn,Staten Island,soiree,26
+yellow,2024,EWR,EWR,journee,244
+yellow,2024,EWR,EWR,matin,57
+yellow,2024,EWR,EWR,nuit,23
+yellow,2024,EWR,EWR,soir,180
+yellow,2024,EWR,EWR,soiree,38
+yellow,2024,Manhattan,Bronx,journee,3428
+yellow,2024,Manhattan,Bronx,matin,1379
+yellow,2024,Manhattan,Bronx,nuit,1308
+yellow,2024,Manhattan,Bronx,soir,1924
+yellow,2024,Manhattan,Bronx,soiree,2148
+yellow,2024,Manhattan,Brooklyn,journee,13428
+yellow,2024,Manhattan,Brooklyn,matin,2890
+yellow,2024,Manhattan,Brooklyn,nuit,11078
+yellow,2024,Manhattan,Brooklyn,soir,13534
+yellow,2024,Manhattan,Brooklyn,soiree,24153
+yellow,2024,Manhattan,EWR,journee,4933
+yellow,2024,Manhattan,EWR,matin,1830
+yellow,2024,Manhattan,EWR,nuit,741
+yellow,2024,Manhattan,EWR,soir,1992
+yellow,2024,Manhattan,EWR,soiree,154
+yellow,2024,Manhattan,Manhattan,journee,986459
+yellow,2024,Manhattan,Manhattan,matin,382039
+yellow,2024,Manhattan,Manhattan,nuit,204575
+yellow,2024,Manhattan,Manhattan,soir,832717
+yellow,2024,Manhattan,Manhattan,soiree,649861
+yellow,2024,Manhattan,Queens,journee,41229
+yellow,2024,Manhattan,Queens,matin,18116
+yellow,2024,Manhattan,Queens,nuit,12241
+yellow,2024,Manhattan,Queens,soir,19484
+yellow,2024,Manhattan,Queens,soiree,11060
+yellow,2024,Manhattan,Staten Island,journee,56
+yellow,2024,Manhattan,Staten Island,matin,27
+yellow,2024,Manhattan,Staten Island,nuit,69
+yellow,2024,Manhattan,Staten Island,soir,35
+yellow,2024,Manhattan,Staten Island,soiree,125
+yellow,2024,Queens,Bronx,journee,2040
+yellow,2024,Queens,Bronx,matin,865
+yellow,2024,Queens,Bronx,nuit,725
+yellow,2024,Queens,Bronx,soir,1718
+yellow,2024,Queens,Bronx,soiree,1618
+yellow,2024,Queens,Brooklyn,journee,13229
+yellow,2024,Queens,Brooklyn,matin,5297
+yellow,2024,Queens,Brooklyn,nuit,4683
+yellow,2024,Queens,Brooklyn,soir,11539
+yellow,2024,Queens,Brooklyn,soiree,13229
+yellow,2024,Queens,EWR,journee,131
+yellow,2024,Queens,EWR,matin,47
+yellow,2024,Queens,EWR,nuit,15
+yellow,2024,Queens,EWR,soir,90
+yellow,2024,Queens,EWR,soiree,37
+yellow,2024,Queens,Manhattan,journee,68487
+yellow,2024,Queens,Manhattan,matin,21131
+yellow,2024,Queens,Manhattan,nuit,10589
+yellow,2024,Queens,Manhattan,soir,51457
+yellow,2024,Queens,Manhattan,soiree,43664
+yellow,2024,Queens,Queens,journee,22689
+yellow,2024,Queens,Queens,matin,10151
+yellow,2024,Queens,Queens,nuit,8731
+yellow,2024,Queens,Queens,soir,17873
+yellow,2024,Queens,Queens,soiree,17537
+yellow,2024,Queens,Staten Island,journee,107
+yellow,2024,Queens,Staten Island,matin,41
+yellow,2024,Queens,Staten Island,nuit,37
+yellow,2024,Queens,Staten Island,soir,112
+yellow,2024,Queens,Staten Island,soiree,101
+yellow,2024,Staten Island,Brooklyn,journee,31
+yellow,2024,Staten Island,Brooklyn,matin,10
+yellow,2024,Staten Island,Brooklyn,nuit,9
+yellow,2024,Staten Island,Brooklyn,soir,21
+yellow,2024,Staten Island,Brooklyn,soiree,12
+yellow,2024,Staten Island,Manhattan,journee,9
+yellow,2024,Staten Island,Manhattan,matin,8
+yellow,2024,Staten Island,Manhattan,soir,6
+yellow,2024,Staten Island,Staten Island,journee,10
+yellow,2024,Staten Island,Staten Island,matin,5
+yellow,2024,Staten Island,Staten Island,nuit,9
+yellow,2024,Staten Island,Staten Island,soiree,12
+yellow,2025,Bronx,Bronx,journee,4984
+yellow,2025,Bronx,Bronx,matin,4244
+yellow,2025,Bronx,Bronx,nuit,2368
+yellow,2025,Bronx,Bronx,soir,3240
+yellow,2025,Bronx,Bronx,soiree,3435
+yellow,2025,Bronx,Brooklyn,journee,595
+yellow,2025,Bronx,Brooklyn,matin,515
+yellow,2025,Bronx,Brooklyn,nuit,209
+yellow,2025,Bronx,Brooklyn,soir,348
+yellow,2025,Bronx,Brooklyn,soiree,304
+yellow,2025,Bronx,Manhattan,journee,3607
+yellow,2025,Bronx,Manhattan,matin,4819
+yellow,2025,Bronx,Manhattan,nuit,1684
+yellow,2025,Bronx,Manhattan,soir,1933
+yellow,2025,Bronx,Manhattan,soiree,1888
+yellow,2025,Bronx,Queens,journee,627
+yellow,2025,Bronx,Queens,matin,537
+yellow,2025,Bronx,Queens,nuit,373
+yellow,2025,Bronx,Queens,soir,410
+yellow,2025,Bronx,Queens,soiree,505
+yellow,2025,Brooklyn,Bronx,journee,670
+yellow,2025,Brooklyn,Bronx,matin,467
+yellow,2025,Brooklyn,Bronx,nuit,616
+yellow,2025,Brooklyn,Bronx,soir,490
+yellow,2025,Brooklyn,Bronx,soiree,699
+yellow,2025,Brooklyn,Brooklyn,journee,27804
+yellow,2025,Brooklyn,Brooklyn,matin,15438
+yellow,2025,Brooklyn,Brooklyn,nuit,14584
+yellow,2025,Brooklyn,Brooklyn,soir,19961
+yellow,2025,Brooklyn,Brooklyn,soiree,22123
+yellow,2025,Brooklyn,EWR,journee,11
+yellow,2025,Brooklyn,EWR,matin,15
+yellow,2025,Brooklyn,EWR,nuit,7
+yellow,2025,Brooklyn,EWR,soir,9
+yellow,2025,Brooklyn,Manhattan,journee,10206
+yellow,2025,Brooklyn,Manhattan,matin,10230
+yellow,2025,Brooklyn,Manhattan,nuit,8913
+yellow,2025,Brooklyn,Manhattan,soir,8058
+yellow,2025,Brooklyn,Manhattan,soiree,11745
+yellow,2025,Brooklyn,Queens,journee,4682
+yellow,2025,Brooklyn,Queens,matin,2760
+yellow,2025,Brooklyn,Queens,nuit,4881
+yellow,2025,Brooklyn,Queens,soir,3432
+yellow,2025,Brooklyn,Queens,soiree,5293
+yellow,2025,Brooklyn,Staten Island,journee,31
+yellow,2025,Brooklyn,Staten Island,matin,23
+yellow,2025,Brooklyn,Staten Island,nuit,56
+yellow,2025,Brooklyn,Staten Island,soir,22
+yellow,2025,Brooklyn,Staten Island,soiree,43
+yellow,2025,EWR,EWR,journee,196
+yellow,2025,EWR,EWR,matin,55
+yellow,2025,EWR,EWR,nuit,31
+yellow,2025,EWR,EWR,soir,150
+yellow,2025,EWR,EWR,soiree,48
+yellow,2025,EWR,Manhattan,journee,9
+yellow,2025,Manhattan,Bronx,journee,5263
+yellow,2025,Manhattan,Bronx,matin,2630
+yellow,2025,Manhattan,Bronx,nuit,3313
+yellow,2025,Manhattan,Bronx,soir,4145
+yellow,2025,Manhattan,Bronx,soiree,4751
+yellow,2025,Manhattan,Brooklyn,journee,18283
+yellow,2025,Manhattan,Brooklyn,matin,4626
+yellow,2025,Manhattan,Brooklyn,nuit,16685
+yellow,2025,Manhattan,Brooklyn,soir,20926
+yellow,2025,Manhattan,Brooklyn,soiree,30967
+yellow,2025,Manhattan,EWR,journee,3619
+yellow,2025,Manhattan,EWR,matin,1182
+yellow,2025,Manhattan,EWR,nuit,667
+yellow,2025,Manhattan,EWR,soir,1504
+yellow,2025,Manhattan,EWR,soiree,150
+yellow,2025,Manhattan,Manhattan,journee,1102974
+yellow,2025,Manhattan,Manhattan,matin,428529
+yellow,2025,Manhattan,Manhattan,nuit,286968
+yellow,2025,Manhattan,Manhattan,soir,987201
+yellow,2025,Manhattan,Manhattan,soiree,780318
+yellow,2025,Manhattan,Queens,journee,42037
+yellow,2025,Manhattan,Queens,matin,18303
+yellow,2025,Manhattan,Queens,nuit,15282
+yellow,2025,Manhattan,Queens,soir,21605
+yellow,2025,Manhattan,Queens,soiree,14545
+yellow,2025,Manhattan,Staten Island,journee,91
+yellow,2025,Manhattan,Staten Island,matin,47
+yellow,2025,Manhattan,Staten Island,nuit,84
+yellow,2025,Manhattan,Staten Island,soir,93
+yellow,2025,Manhattan,Staten Island,soiree,136
+yellow,2025,Queens,Bronx,journee,2347
+yellow,2025,Queens,Bronx,matin,1121
+yellow,2025,Queens,Bronx,nuit,1318
+yellow,2025,Queens,Bronx,soir,2060
+yellow,2025,Queens,Bronx,soiree,2138
+yellow,2025,Queens,Brooklyn,journee,15685
+yellow,2025,Queens,Brooklyn,matin,7031
+yellow,2025,Queens,Brooklyn,nuit,8401
+yellow,2025,Queens,Brooklyn,soir,14730
+yellow,2025,Queens,Brooklyn,soiree,18404
+yellow,2025,Queens,EWR,journee,169
+yellow,2025,Queens,EWR,matin,65
+yellow,2025,Queens,EWR,nuit,17
+yellow,2025,Queens,EWR,soir,120
+yellow,2025,Queens,EWR,soiree,46
+yellow,2025,Queens,Manhattan,journee,72339
+yellow,2025,Queens,Manhattan,matin,25153
+yellow,2025,Queens,Manhattan,nuit,15775
+yellow,2025,Queens,Manhattan,soir,56257
+yellow,2025,Queens,Manhattan,soiree,49720
+yellow,2025,Queens,Queens,journee,33891
+yellow,2025,Queens,Queens,matin,17107
+yellow,2025,Queens,Queens,nuit,18011
+yellow,2025,Queens,Queens,soir,25824
+yellow,2025,Queens,Queens,soiree,29606
+yellow,2025,Queens,Staten Island,journee,144
+yellow,2025,Queens,Staten Island,matin,40
+yellow,2025,Queens,Staten Island,nuit,51
+yellow,2025,Queens,Staten Island,soir,150
+yellow,2025,Queens,Staten Island,soiree,150
+yellow,2025,Staten Island,Brooklyn,journee,61
+yellow,2025,Staten Island,Brooklyn,matin,81
+yellow,2025,Staten Island,Brooklyn,nuit,20
+yellow,2025,Staten Island,Brooklyn,soir,43
+yellow,2025,Staten Island,Brooklyn,soiree,34
+yellow,2025,Staten Island,Manhattan,journee,6
+yellow,2025,Staten Island,Manhattan,matin,35
+yellow,2025,Staten Island,Manhattan,nuit,10
+yellow,2025,Staten Island,Manhattan,soir,10
+yellow,2025,Staten Island,Manhattan,soiree,13
+yellow,2025,Staten Island,Queens,matin,6
+yellow,2025,Staten Island,Queens,soir,6
+yellow,2025,Staten Island,Staten Island,journee,36
+yellow,2025,Staten Island,Staten Island,matin,50
+yellow,2025,Staten Island,Staten Island,nuit,11
+yellow,2025,Staten Island,Staten Island,soir,16
+yellow,2025,Staten Island,Staten Island,soiree,18

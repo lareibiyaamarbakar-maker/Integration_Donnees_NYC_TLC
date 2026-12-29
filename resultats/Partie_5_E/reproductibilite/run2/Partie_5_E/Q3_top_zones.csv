@@ -1,0 +1,41 @@
+categorie,annee,zone_depart,Zone,departs
+hvfhv,2024,138,LaGuardia Airport,434599
+hvfhv,2024,132,JFK Airport,395202
+hvfhv,2024,61,Crown Heights North,266834
+hvfhv,2024,79,East Village,266833
+hvfhv,2024,230,Times Sq/Theatre District,255151
+hvfhv,2024,161,Midtown Center,245638
+hvfhv,2024,231,TriBeCa/Civic Center,241462
+hvfhv,2024,68,East Chelsea,240179
+hvfhv,2024,246,West Chelsea/Hudson Yards,236861
+hvfhv,2024,76,East New York,220620
+hvfhv,2025,138,LaGuardia Airport,465315
+hvfhv,2025,132,JFK Airport,372485
+hvfhv,2025,61,Crown Heights North,268128
+hvfhv,2025,79,East Village,246878
+hvfhv,2025,230,Times Sq/Theatre District,246833
+hvfhv,2025,161,Midtown Center,239074
+hvfhv,2025,37,Bushwick South,235007
+hvfhv,2025,231,TriBeCa/Civic Center,230614
+hvfhv,2025,76,East New York,228593
+hvfhv,2025,255,Williamsburg (North Side),218846
+yellow,2024,237,Upper East Side South,181572
+yellow,2024,161,Midtown Center,172348
+yellow,2024,236,Upper East Side North,166993
+yellow,2024,132,JFK Airport,161576
+yellow,2024,138,LaGuardia Airport,125390
+yellow,2024,162,Midtown East,123937
+yellow,2024,142,Lincoln Square East,123583
+yellow,2024,230,Times Sq/Theatre District,119691
+yellow,2024,186,Penn Station/Madison Sq West,112752
+yellow,2024,163,Midtown North,105811
+yellow,2025,237,Upper East Side South,203997
+yellow,2025,161,Midtown Center,181890
+yellow,2025,132,JFK Airport,181694
+yellow,2025,236,Upper East Side North,179847
+yellow,2025,142,Lincoln Square East,134773
+yellow,2025,230,Times Sq/Theatre District,133521
+yellow,2025,162,Midtown East,130566
+yellow,2025,186,Penn Station/Madison Sq West,127167
+yellow,2025,138,LaGuardia Airport,123084
+yellow,2025,234,Union Sq,117919

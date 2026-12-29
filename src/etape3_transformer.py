@@ -64,7 +64,7 @@ def main():
       t AS (SELECT *, date_diff('second', depart_a, arrivee_a) AS duree_s,
               hash(categorie, operateur, depart_a, arrivee_a, zone_depart, zone_arrivee,
                    distance_miles, montant_hors_pourboire) AS id_course FROM u),
-      r AS (SELECT *, row_number() OVER (PARTITION BY id_course) AS rang FROM t)
+      r AS (SELECT *, row_number() OVER (PARTITION BY id_course ORDER BY total_facture NULLS LAST, tarif_base NULLS LAST, mode_paiement NULLS LAST, controle_tarif, peage_urbain NULLS LAST, mois_source) AS rang FROM t)
       SELECT * EXCLUDE (rang), {REGLES} FROM r""")
     bilan = con.execute("""SELECT categorie, annee, coalesce(motif_rejet, 'gardee') AS decision,
         count(*) AS lignes FROM courses GROUP BY ALL ORDER BY ALL""").fetchdf()
@@ -101,6 +101,7 @@ def main():
       WHERE motif_rejet IS NOT NULL GROUP BY ALL) TO '{TRAITE / 'rejets.csv'}' (HEADER)""")
     lues = con.execute("SELECT count(*) FROM courses").fetchone()[0]
     assert lues == int(bilan.lignes.sum()), "Des lignes ont disparu sans motif"
+    assert con.execute(f"SELECT count(*) FROM read_parquet('{sortie}/**/*.parquet')").fetchone()[0] == int(bilan.loc[bilan.decision=='gardee','lignes'].sum())
     ecrire("bilan_regles.json", bilan.to_dict("records"))
     print(bilan.to_string(index=False))
 

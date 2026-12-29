@@ -1,0 +1,6 @@
+case_id,label_final,categorie,annee,prediction_ia,prediction_regle,score,duree_s,distance_miles,tarif_base,montant_hors_pourboire,total_facture,heure
+C008,1,yellow,2025,1,0,0.1173421185230512,4,0.04,85.0,86.0,107.5,6
+C010,0,hvfhv,2024,1,0,0.018036454091594,5157,38.85,124.47,168.14,168.14,13
+C014,1,yellow,2024,0,1,-0.0334260457815253,1102,7.1,-30.3,-35.3,-35.3,20
+C015,0,hvfhv,2024,1,0,0.012966816911586,3132,27.67,169.43,191.88,191.88,12
+C022,1,yellow,2025,0,1,-0.1790531104515145,850,2.6,-7.05,-2.3,-2.3,22

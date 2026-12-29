@@ -1,0 +1,61 @@
+{
+  "python": "3.11.0",
+  "systeme": "Windows-10-10.0.26300-SP0",
+  "etapes": [
+    {
+      "etape": "etape1_telecharger",
+      "secondes": 1.983,
+      "code": 0
+    },
+    {
+      "etape": "etape2_auditer",
+      "secondes": 18.328,
+      "code": 0
+    },
+    {
+      "etape": "etape3_transformer",
+      "secondes": 278.04,
+      "code": 0
+    },
+    {
+      "etape": "verif_paires",
+      "secondes": 2.322,
+      "code": 0
+    },
+    {
+      "etape": "etape4_qualite",
+      "secondes": 22.081,
+      "code": 0
+    },
+    {
+      "etape": "etape5_analyser",
+      "secondes": 7.114,
+      "code": 0
+    },
+    {
+      "etape": "etape6_comparer_tlc",
+      "secondes": 1.212,
+      "code": 0
+    },
+    {
+      "etape": "etape8_vie_privee",
+      "secondes": 26.378,
+      "code": 0
+    },
+    {
+      "etape": "empreinte",
+      "secondes": 4.736,
+      "code": 0
+    },
+    {
+      "etape": "etape7_ia",
+      "secondes": 21.326,
+      "code": 0
+    },
+    {
+      "etape": "evaluer_ia",
+      "secondes": 2.602,
+      "code": 0
+    }
+  ]
+}

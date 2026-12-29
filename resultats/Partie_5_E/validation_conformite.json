@@ -1,0 +1,30 @@
+{
+  "sources_identiques": true,
+  "audit_identique": true,
+  "questions": {
+    "Q1_volumes.csv": true,
+    "Q2_heures.csv": true,
+    "Q3_top_zones.csv": true,
+    "Q4_duree.csv": true,
+    "Q5_prix_mile.csv": true,
+    "Q6_peage.csv": true
+  },
+  "annotations_humaines": {
+    "statut": "en_attente",
+    "cas": 0,
+    "doubles": 0
+  },
+  "reproductibilite": {
+    "identique": true,
+    "detail": {
+      "fait": true,
+      "dim_zone": true,
+      "config_sha256": true,
+      "sources": true,
+      "sorties": true
+    }
+  },
+  "MTA": true,
+  "tests_reussis": 8,
+  "C3_C6_identiques": true
+}

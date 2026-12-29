@@ -1,0 +1,301 @@
+case_id,label_final,justification
+C001,0,Plausible
+C002,0,Plausible
+C003,0,Plausible
+C004,0,Plausible
+C005,0,Plausible
+C006,0,Plausible
+C007,0,Plausible
+C008,1,Tarif disproportionné
+C009,0,Plausible
+C010,0,Plausible
+C011,0,Plausible
+C012,1,Distance nulle ; Montant négatif (remboursement possible)
+C013,0,Plausible
+C014,1,Montant négatif (remboursement possible)
+C015,0,Plausible
+C016,0,Plausible
+C017,0,Plausible
+C018,0,Plausible
+C019,0,Plausible
+C020,0,Plausible
+C021,0,Plausible
+C022,1,Montant négatif (remboursement possible)
+C023,0,Plausible
+C024,0,Plausible
+C025,1,Tarif disproportionné
+C026,1,Distance nulle
+C027,0,Plausible
+C028,0,Plausible
+C029,0,Plausible
+C030,0,Plausible
+C031,0,Plausible
+C032,0,Plausible
+C033,0,Plausible
+C034,1,Durée excessive
+C035,0,Plausible
+C036,1,Durée nulle
+C037,0,Plausible
+C038,0,Plausible
+C039,1,Distance nulle ; Tarif disproportionné
+C040,0,Plausible
+C041,0,Plausible
+C042,0,Plausible
+C043,0,Plausible
+C044,1,Distance nulle ; Tarif disproportionné
+C045,0,Plausible
+C046,0,Plausible
+C047,0,Plausible
+C048,0,Plausible
+C049,0,Plausible (annulation possible)
+C050,0,Plausible
+C051,0,Plausible
+C052,0,Plausible
+C053,0,Plausible
+C054,0,Plausible
+C055,0,Plausible
+C056,0,Plausible
+C057,0,Plausible
+C058,0,Plausible
+C059,0,Plausible
+C060,0,Plausible
+C061,0,Plausible
+C062,1,Montant négatif (remboursement possible)
+C063,0,Plausible
+C064,0,Plausible
+C065,0,Plausible
+C066,1,Durée excessive
+C067,1,Tarif disproportionné
+C068,0,Plausible
+C069,1,Montant négatif (remboursement possible)
+C070,0,Plausible (annulation possible)
+C071,1,Tarif disproportionné
+C072,1,Distance nulle
+C073,0,Plausible
+C074,0,Plausible
+C075,1,Montant négatif (remboursement possible)
+C076,0,Plausible
+C077,0,Plausible
+C078,0,Plausible
+C079,0,Plausible
+C080,0,Plausible
+C081,0,Plausible
+C082,0,Plausible
+C083,0,Plausible
+C084,1,Distance nulle ; Tarif de base négatif (remboursement possible)
+C085,0,Plausible
+C086,1,Montant négatif (remboursement possible)
+C087,1,Tarif de base négatif (remboursement possible)
+C088,0,Plausible
+C089,0,Plausible
+C090,0,Plausible
+C091,0,Plausible
+C092,1,Tarif disproportionné
+C093,0,Plausible
+C094,0,Plausible
+C095,1,Distance nulle
+C096,0,Plausible
+C097,0,Plausible
+C098,0,Plausible
+C099,0,Plausible
+C100,0,Plausible (annulation possible)
+C101,0,Plausible
+C102,0,Plausible
+C103,1,Tarif disproportionné
+C104,0,Plausible
+C105,0,Plausible
+C106,0,Plausible
+C107,1,Montant négatif (remboursement possible)
+C108,0,Plausible
+C109,0,Plausible
+C110,1,Tarif disproportionné
+C111,1,Montant négatif (remboursement possible)
+C112,0,Plausible (annulation possible)
+C113,0,Plausible
+C114,0,Plausible
+C115,0,Plausible
+C116,1,Tarif de base négatif (remboursement possible)
+C117,0,Plausible
+C118,0,Plausible
+C119,0,Plausible
+C120,0,Plausible
+C121,1,Montant négatif (remboursement possible)
+C122,0,Plausible
+C123,0,Plausible
+C124,0,Plausible
+C125,1,Distance nulle ; Tarif disproportionné
+C126,0,Plausible
+C127,1,Montant négatif (remboursement possible)
+C128,1,Montant négatif (remboursement possible)
+C129,0,Plausible
+C130,0,Plausible
+C131,1,Montant négatif (remboursement possible)
+C132,1,Durée nulle
+C133,0,Plausible
+C134,1,Tarif de base négatif (remboursement possible)
+C135,0,Plausible
+C136,0,Plausible
+C137,0,Plausible
+C138,0,Plausible
+C139,0,Plausible
+C140,0,Plausible
+C141,1,Distance nulle ; Tarif disproportionné
+C142,0,Plausible
+C143,0,Plausible
+C144,1,Distance nulle
+C145,0,Plausible
+C146,0,Plausible
+C147,1,Montant négatif (remboursement possible)
+C148,0,Plausible
+C149,1,Tarif disproportionné
+C150,0,Plausible
+C151,0,Plausible
+C152,0,Plausible
+C153,0,Plausible
+C154,0,Plausible
+C155,0,Plausible
+C156,0,Plausible
+C157,0,Plausible
+C158,0,Plausible
+C159,0,Plausible
+C160,0,Plausible
+C161,0,Plausible
+C162,0,Plausible
+C163,0,Plausible
+C164,0,Plausible
+C165,0,Plausible
+C166,0,Plausible
+C167,0,Plausible
+C168,0,Plausible
+C169,0,Plausible
+C170,1,Montant négatif (remboursement possible)
+C171,1,Tarif disproportionné
+C172,0,Plausible
+C173,0,Plausible
+C174,1,Montant négatif (remboursement possible)
+C175,0,Plausible
+C176,0,Plausible
+C177,1,Montant négatif (remboursement possible)
+C178,0,Plausible
+C179,0,Plausible
+C180,1,Vitesse excessive
+C181,0,Plausible
+C182,0,Plausible
+C183,0,Plausible
+C184,0,Plausible
+C185,0,Plausible
+C186,0,Plausible
+C187,0,Plausible
+C188,0,Plausible
+C189,0,Plausible
+C190,1,Distance nulle ; Tarif disproportionné
+C191,1,Montant négatif (remboursement possible)
+C192,0,Plausible
+C193,0,Plausible
+C194,0,Plausible
+C195,0,Plausible
+C196,0,Plausible
+C197,0,Plausible
+C198,0,Plausible
+C199,0,Plausible
+C200,0,Plausible
+C201,0,Plausible
+C202,1,Tarif de base négatif (remboursement possible)
+C203,0,Plausible
+C204,0,Plausible
+C205,0,Plausible
+C206,0,Plausible
+C207,0,Plausible
+C208,1,Montant négatif (remboursement possible)
+C209,1,Montant négatif (remboursement possible)
+C210,1,Montant négatif (remboursement possible)
+C211,1,Tarif de base négatif (remboursement possible)
+C212,0,Plausible
+C213,0,Plausible
+C214,0,Plausible
+C215,0,Plausible
+C216,0,Plausible
+C217,1,Montant négatif (remboursement possible)
+C218,0,Plausible
+C219,0,Plausible
+C220,1,Distance nulle
+C221,1,Tarif de base négatif (remboursement possible)
+C222,0,Plausible
+C223,0,Plausible
+C224,0,Plausible
+C225,1,Tarif disproportionné
+C226,0,Plausible (annulation possible)
+C227,0,Plausible
+C228,0,Plausible
+C229,0,Plausible
+C230,0,Plausible
+C231,0,Plausible (annulation possible)
+C232,0,Plausible
+C233,0,Plausible
+C234,0,Plausible
+C235,0,Plausible
+C236,0,Plausible
+C237,1,Montant négatif (remboursement possible)
+C238,0,Plausible
+C239,0,Plausible
+C240,0,Plausible
+C241,0,Plausible
+C242,0,Plausible
+C243,0,Plausible
+C244,1,Montant négatif (remboursement possible)
+C245,0,Plausible
+C246,0,Plausible
+C247,0,Plausible
+C248,0,Plausible
+C249,0,Plausible
+C250,0,Plausible
+C251,1,Tarif disproportionné
+C252,1,Montant négatif (remboursement possible)
+C253,1,Montant négatif (remboursement possible)
+C254,0,Plausible
+C255,1,Montant négatif (remboursement possible)
+C256,0,Plausible
+C257,1,Tarif de base négatif (remboursement possible)
+C258,0,Plausible
+C259,0,Plausible
+C260,0,Plausible
+C261,0,Plausible
+C262,1,Montant négatif (remboursement possible)
+C263,0,Plausible
+C264,0,Plausible
+C265,0,Plausible
+C266,0,Plausible
+C267,0,Plausible
+C268,1,Montant négatif (remboursement possible)
+C269,0,Plausible
+C270,0,Plausible
+C271,1,Distance nulle ; Montant négatif (remboursement possible)
+C272,1,Montant négatif (remboursement possible)
+C273,0,Plausible
+C274,0,Plausible
+C275,0,Plausible
+C276,0,Plausible
+C277,0,Plausible
+C278,1,Montant négatif (remboursement possible)
+C279,1,Montant négatif (remboursement possible)
+C280,0,Plausible
+C281,0,Plausible
+C282,0,Plausible
+C283,0,Plausible
+C284,0,Plausible
+C285,0,Plausible
+C286,0,Plausible
+C287,0,Plausible
+C288,1,Vitesse excessive
+C289,0,Plausible
+C290,1,Tarif disproportionné
+C291,0,Plausible
+C292,0,Plausible
+C293,1,Montant négatif (remboursement possible)
+C294,0,Plausible
+C295,0,Plausible
+C296,0,Plausible
+C297,0,Plausible
+C298,0,Plausible
+C299,0,Plausible
+C300,0,Plausible

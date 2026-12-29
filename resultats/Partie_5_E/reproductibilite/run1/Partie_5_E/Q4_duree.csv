@@ -1,0 +1,25 @@
+Borough,categorie,annee,duree_mediane_min,courses
+Bronx,hvfhv,2024,14.4,2521796
+Bronx,hvfhv,2025,14.3,2686023
+Bronx,yellow,2024,29.1,11827
+Bronx,yellow,2025,20.7,36607
+Brooklyn,hvfhv,2024,16.1,5433423
+Brooklyn,hvfhv,2025,15.8,5670136
+Brooklyn,yellow,2024,24.2,53311
+Brooklyn,yellow,2025,22.0,173183
+EWR,hvfhv,2024,3.5,1
+EWR,hvfhv,2025,4.1,1
+EWR,yellow,2024,0.1,577
+EWR,yellow,2025,0.1,517
+Manhattan,hvfhv,2024,18.3,8116763
+Manhattan,hvfhv,2025,18.2,7776277
+Manhattan,yellow,2024,12.3,3255760
+Manhattan,yellow,2025,12.9,3767737
+Queens,hvfhv,2024,17.3,4329699
+Queens,hvfhv,2025,16.9,4627143
+Queens,yellow,2024,36.1,337468
+Queens,yellow,2025,32.6,425993
+Staten Island,hvfhv,2024,12.3,301892
+Staten Island,hvfhv,2025,12.3,330579
+Staten Island,yellow,2024,21.8,167
+Staten Island,yellow,2025,22.7,466

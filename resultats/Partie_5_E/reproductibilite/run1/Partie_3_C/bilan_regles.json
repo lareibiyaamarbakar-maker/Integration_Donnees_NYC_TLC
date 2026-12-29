@@ -1,0 +1,74 @@
+[
+  {
+    "categorie": "hvfhv",
+    "annee": 2024,
+    "decision": "gardee",
+    "lignes": 20704437
+  },
+  {
+    "categorie": "hvfhv",
+    "annee": 2024,
+    "decision": "total_negatif",
+    "lignes": 101
+  },
+  {
+    "categorie": "hvfhv",
+    "annee": 2025,
+    "decision": "gardee",
+    "lignes": 21091032
+  },
+  {
+    "categorie": "hvfhv",
+    "annee": 2025,
+    "decision": "total_negatif",
+    "lignes": 161
+  },
+  {
+    "categorie": "yellow",
+    "annee": 2024,
+    "decision": "duree_negative",
+    "lignes": 42
+  },
+  {
+    "categorie": "yellow",
+    "annee": 2024,
+    "decision": "gardee",
+    "lignes": 3674766
+  },
+  {
+    "categorie": "yellow",
+    "annee": 2024,
+    "decision": "hors_periode",
+    "lignes": 33
+  },
+  {
+    "categorie": "yellow",
+    "annee": 2024,
+    "decision": "total_negatif",
+    "lignes": 48992
+  },
+  {
+    "categorie": "yellow",
+    "annee": 2025,
+    "decision": "duree_negative",
+    "lignes": 101
+  },
+  {
+    "categorie": "yellow",
+    "annee": 2025,
+    "decision": "gardee",
+    "lignes": 4479176
+  },
+  {
+    "categorie": "yellow",
+    "annee": 2025,
+    "decision": "hors_periode",
+    "lignes": 24
+  },
+  {
+    "categorie": "yellow",
+    "annee": 2025,
+    "decision": "total_negatif",
+    "lignes": 112544
+  }
+]

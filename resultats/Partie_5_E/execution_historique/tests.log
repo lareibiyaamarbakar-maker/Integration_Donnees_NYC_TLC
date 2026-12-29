@@ -1,0 +1,13 @@
+test_evaluateur_sur_fixture (test_projet.TestEvaluationTechnique.test_evaluateur_sur_fixture) ... ok
+test_metriques (test_projet.TestIA.test_metriques) ... ok
+test_regles (test_projet.TestIA.test_regles) ... ok
+test_bilan (test_projet.TestIntegration.test_bilan) ... ok
+test_privacy (test_projet.TestIntegration.test_privacy) ... ok
+test_annotation (test_projet.TestResultats.test_annotation) ... ok
+test_qualite (test_projet.TestResultats.test_qualite) ... ok
+test_questions (test_projet.TestResultats.test_questions) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.051s
+
+OK

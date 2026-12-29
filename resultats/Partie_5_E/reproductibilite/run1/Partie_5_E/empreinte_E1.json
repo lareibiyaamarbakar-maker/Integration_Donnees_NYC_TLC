@@ -1,0 +1,294 @@
+{
+  "fait": {
+    "schema": [
+      [
+        "id_course",
+        "UBIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "operateur",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "depart_a",
+        "TIMESTAMP",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "arrivee_a",
+        "TIMESTAMP",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "zone_depart",
+        "INTEGER",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "zone_arrivee",
+        "INTEGER",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "distance_miles",
+        "DOUBLE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "tarif_base",
+        "DOUBLE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "total_facture",
+        "DOUBLE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "montant_hors_pourboire",
+        "DOUBLE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "peage_urbain",
+        "DOUBLE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "mode_paiement",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "controle_tarif",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "duree_fiable",
+        "BOOLEAN",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "distance_fiable",
+        "BOOLEAN",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "duree_min",
+        "DOUBLE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "vitesse_mph",
+        "DOUBLE",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "tranche_horaire",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "vers_zone_peage",
+        "BOOLEAN",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "confiance_zone",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "paire_opposee",
+        "BOOLEAN",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "annee",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "categorie",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ]
+    ],
+    "signature": [
+      [
+        "hvfhv",
+        2024,
+        20704437,
+        "190938320376513749970574589",
+        "15800501283507551867"
+      ],
+      [
+        "hvfhv",
+        2025,
+        21091032,
+        "194501520616081650274760377",
+        "12140902713746494365"
+      ],
+      [
+        "yellow",
+        2024,
+        3674766,
+        "33895471102635066920993423",
+        "9309740657484745195"
+      ],
+      [
+        "yellow",
+        2025,
+        4479176,
+        "41326151740489727250985495",
+        "15223139162509863637"
+      ]
+    ]
+  },
+  "dim_zone": {
+    "schema": [
+      [
+        "LocationID",
+        "BIGINT",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "Borough",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "Zone",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "service_zone",
+        "VARCHAR",
+        "YES",
+        null,
+        null,
+        null
+      ],
+      [
+        "dans_zone_peage",
+        "BOOLEAN",
+        "YES",
+        null,
+        null,
+        null
+      ]
+    ],
+    "signature": [
+      [
+        265,
+        "2415781599522506473468",
+        "4888380890667319930"
+      ]
+    ]
+  },
+  "config_sha256": "2eab40a49b1598d2754c35a2ec3d95d7a56525a90ae869c0f7d40ae25ebc1a26",
+  "sources": {
+    "fhvhv_tripdata_2024-05.parquet": "152db11cbc95a796fea0b9cb26184b3c4cfad181fa9d7488d4c61f06c521b4b5",
+    "fhvhv_tripdata_2025-05.parquet": "424be0dcc1248fd83dbf235805f2d475e19196ad64dc2e1d2e9c7b771851585a",
+    "taxi_zone_lookup.csv": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "yellow_tripdata_2024-05.parquet": "1974230be2b5a3ea92e47b5eb77f32dbf1de896d81ad8df4ab6faba52749ad23",
+    "yellow_tripdata_2025-05.parquet": "7ef46bcd0fceee7f8c0bb38a532be05bceefabb512d4bb0b32a7727dd862b15c"
+  },
+  "sorties": {
+    "E3_bilan.csv": "68b8e08c969a591d7e764a826f68681709b2d5b23e2e8e240ddc8a61b051d73e",
+    "E3_signales.csv": "ac340d4e0268f3f09658b3b589ec0bce1a45f8ee39b043bbdfb910a5e39d693f",
+    "E6_comparaison_TLC.csv": "b7d9f52652df843a9b41ad47995200926c4d01e7c331192d3adbab6c2a282898",
+    "G2_global.csv": "9ef9b1ac1e79909e6cc44d13d7a5ed796188dbdcae3bb17287540b13e83bc58b",
+    "G3_publication.csv": "a316a2c12ab98e4a9533fef0a23f51edd3611a3617df28492a3a0163fc3714ea",
+    "Q1_volumes.csv": "e93bf8a9bb1af669ee2f8dde5c06fce7ef0746f6bb9b91fdc653a202168c8f6b",
+    "Q2_heures.csv": "018ba62fc43e2befcce357d30e249b2543e8da1b03005d402866f6d46df96138",
+    "Q3_top_zones.csv": "6fc59b081f98ba962270a1c00b391e0261d6028c7106dbabe2ed2c766ad6be5a",
+    "Q4_duree.csv": "292f97878bafbebdde1073a55d3622e53e2ff2f141ff8059e377527a82f077f6",
+    "Q5_prix_mile.csv": "0a42131b2460f55391df5c36836fa1cc8cea99875fdccc2a015a89bb165067da",
+    "Q6_peage.csv": "d1aa4a537200b1c7fc0ae709cbff4f8ec0cac23865fce79250012d3d18b5bba4",
+    "qualite_avant_apres.csv": "249d64c23ec2cb1c57b8e627033bb6cf2542eb07d0ff8702a3f5c9d985d664c0",
+    "vie_privee.csv": "bd7c53a6c5fa3dea39564a9dcefcdd0d6c56fa60ab34f219231e934d70160275"
+  }
+}

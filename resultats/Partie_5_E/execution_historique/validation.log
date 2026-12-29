@@ -1,0 +1,44 @@
+phase categorie  annee   lignes  completude  unicite   validite  coherence_stricte  coherence_expliquee  integrite_fk  geo_exploitable
+avant     hvfhv   2024 20704538       100.0    100.0  99.999512          99.998078            99.998078         100.0        95.782224
+avant     hvfhv   2025 21091193       100.0    100.0  99.999237          99.997810            99.997810         100.0        95.381167
+avant    yellow   2024  3723833       100.0    100.0  98.682352          70.165418            99.807000         100.0        98.960077
+avant    yellow   2025  4591845       100.0    100.0  97.546324          63.751542            94.945888         100.0        99.242766
+apres     hvfhv   2024 20704437       100.0    100.0 100.000000          99.998566            99.998566         100.0        95.782204
+apres     hvfhv   2025 21091032       100.0    100.0 100.000000          99.998573            99.998573         100.0        95.381136
+apres    yellow   2024  3674766       100.0    100.0 100.000000          69.772579            99.809702         100.0        98.965023
+apres    yellow   2025  4479176       100.0    100.0 100.000000          63.306376            94.877317         100.0        99.251894
+
+real	0m36.923s
+user	1m23.856s
+sys	0m33.463s
+Q1_volumes 4
+Q2_heures 192
+Q3_top_zones 40
+Q4_duree 24
+Q5_prix_mile 4
+Q6_peage 4
+
+real	0m8.508s
+user	0m19.909s
+sys	0m5.440s
+       niveau categorie  annee  groupes  groupes_a_risque  courses_a_risque  courses  pct_courses_a_risque
+   zone_heure     hvfhv   2024  7242471           6119606           9876215 20704437             47.700959
+   zone_heure     hvfhv   2025  7268981           6137845           9898914 21091032             46.934233
+   zone_heure    yellow   2024  1324918           1119870           1827438  3674766             49.729371
+   zone_heure    yellow   2025  1716795           1477870           2308401  4479176             51.536287
+ zone_tranche     hvfhv   2024  3189851           2208531           3826028 20704437             18.479266
+ zone_tranche     hvfhv   2025  3197076           2213346           3835281 21091032             18.184416
+ zone_tranche    yellow   2024   605292            423322            699827  3674766             19.044124
+ zone_tranche    yellow   2025   851024            638709            999016  4479176             22.303567
+    zone_jour     hvfhv   2024  1135946            623420           1169648 20704437              5.649263
+    zone_jour     hvfhv   2025  1137828            624345           1170468 21091032              5.549600
+    zone_jour    yellow   2024   257337            163217            254287  3674766              6.919815
+    zone_jour    yellow   2025   388446            272680            430133  4479176              9.602949
+borough_heure     hvfhv   2024    25602              3683              7506 20704437              0.036253
+borough_heure     hvfhv   2025    25650              3536              7142 21091032              0.033863
+borough_heure    yellow   2024    18556              6940             12820  3674766              0.348866
+borough_heure    yellow   2025    19421              6462             12240  4479176              0.273265
+
+real	0m30.581s
+user	1m7.693s
+sys	0m25.757s

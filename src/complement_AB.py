@@ -6,7 +6,7 @@ c=connexion()
 c.execute("set threads=5")
 assert c.execute("select count(*),count(distinct LocationID) from zones").fetchone()==(265,265)
 RESULTATS.mkdir(exist_ok=True,parents=True)
-out=open(RESULTATS/'sensibilite.csv','w',encoding='utf8',newline='')
+out=open(chemin_resultat(RESULTATS, 'sensibilite.csv'),'w',encoding='utf8',newline='')
 w=csv.writer(out)
 w.writerow(['source','mois','exclusion','question','groupe','brut','sans','delta'])
 for cat,read in [('yellow',lire_yellow),('fhvhv',lire_hvfhv)]:

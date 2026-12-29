@@ -1,0 +1,5 @@
+OK yellow_tripdata_2024-05.parquet : 3,723,833 lignes
+OK yellow_tripdata_2025-05.parquet : 4,591,845 lignes
+OK fhvhv_tripdata_2024-05.parquet : 20,704,538 lignes
+OK fhvhv_tripdata_2025-05.parquet : 21,091,193 lignes
+OK taxi_zone_lookup.csv : 265 lignes
