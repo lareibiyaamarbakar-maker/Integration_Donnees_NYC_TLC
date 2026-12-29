@@ -263,16 +263,6 @@ Contributions documentées :
 - **ACHRAF EL BOUMASHOULI** — sections E.
 - **GHIZLANE AFAILAL TREBAK** — sections F et G.
 
-L'attribution A/B, les contributions individuelles et le journal hebdomadaire restent à confirmer.
-
-- [x] Rapport technique structuré de A à G
-- [x] Schémas et résultats archivés
-- [x] Scripts, SQL, configuration et documentation
-- [x] Comparaison des deux passages E/G enregistrés
-- [ ] Installation et exécution du dépôt final sur poste neuf
-- [ ] Annotation humaine indépendante et actualisation de F3–F5
-- [ ] Validation nominative des contributions et journal de bord
-
 L'IA générative a assisté les tests techniques et la rédaction. Les annotations simulées sont conservées séparément et ne remplacent pas la validation humaine.
 
 ---
