@@ -258,9 +258,10 @@ Les fichiers sources, dates de téléchargement et empreintes sont consignés da
 
 Contributions documentées :
 
+- **Attouf Sara** — sections A et B.
 - **Attouf Sara** — sections C et D.
-- **ACHRAF EL BOUMASHOULI** — co-signataire des sections E, F et G.
-- **GHIZLANE AFAILAL TREBAK** — co-signataire des sections E, F et G.
+- **ACHRAF EL BOUMASHOULI** — sections E.
+- **GHIZLANE AFAILAL TREBAK** — sections F et G.
 
 L'attribution A/B, les contributions individuelles et le journal hebdomadaire restent à confirmer.
 
