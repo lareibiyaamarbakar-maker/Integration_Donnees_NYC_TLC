@@ -11,7 +11,7 @@ Faculté des Sciences et Techniques de Tanger (FSTT) — Université Abdelmalek 
 Module : *Data Spaces, Data Integration & Semantic Interoperability*  
 Année universitaire 2026–2027
 
-[Rapport technique A–G](rapport/Rapport_Complet_NYC_TLC_A_G.pdf) · [Structure détaillée](STRUCTURE_PROJET.md) · [Validation technique](RAPPORT_VALIDATION.md)
+[Rapport technique A–G](Rapport/Rapport_Final_NYC_TLC_A_G.pdf)
 
 ---
 
@@ -44,7 +44,7 @@ Ces chiffres proviennent des résultats archivés. La validation sur une machine
 | Yellow Taxi | 3 674 766 | 4 479 176 |
 | HVFHV | 20 704 437 | 21 091 032 |
 
-![Évolution des volumes de courses](resultats/Partie_5_E/figures/Q1_volumes.png)
+![Évolution des volumes de courses](https://raw.githubusercontent.com/lareibiyaamarbakar-maker/Integration_Donnees_NYC_TLC/main/resultats/Partie_5_E/figures/Q1_volumes.png)
 
 *Sources : [bilan des règles](resultats/Partie_5_E/E3_bilan.csv), [volumes Q1](resultats/Partie_5_E/Q1_volumes.csv), [comparaison des exécutions](resultats/Partie_5_E/reproductibilite/comparaison.json) et [agrégation G3](resultats/Partie_7_G/G3_publication.csv).*
 
@@ -52,11 +52,11 @@ Ces chiffres proviennent des résultats archivés. La validation sur une machine
 
 Le pipeline télécharge les données sources et contrôle leur format et leurs empreintes SHA-256. Il harmonise les schémas, applique les règles de qualité, construit une table de faits partitionnée et une dimension géographique, puis calcule les résultats analytiques, les mesures IA et les agrégats de confidentialité.
 
-![Architecture du pipeline NYC TLC](docs/schemas/D3_architecture.png)
+![Architecture du pipeline NYC TLC](https://raw.githubusercontent.com/lareibiyaamarbakar-maker/Integration_Donnees_NYC_TLC/main/docs/schemas/D3_architecture.png)
 
 ### Modèle de données cible
 
-![Modèle de données cible en étoile](docs/schemas/C1_modele_cible.png)
+![Modèle de données cible en étoile](https://raw.githubusercontent.com/lareibiyaamarbakar-maker/Integration_Donnees_NYC_TLC/main/docs/schemas/C1_modele_cible.png)
 
 - **fait_course** : une ligne par course retenue ; identifiant métier, opérateur, horaires, zones, distance, montants et indicateurs de qualité.
 - **dim_zone** : référentiel des zones, boroughs et appartenance au périmètre de péage ; utilisé pour les départs et les arrivées.
@@ -66,15 +66,15 @@ Voir le [schéma conceptuel A3](docs/schemas/A3_schema_conceptuel.png).
 
 ## Sections A à G
 
-| Partie | Objectif | Documentation / résultats |
+| Partie | Objectif | Résultats |
 |---|---|---|
-| **A** | Cadrage, sources TLC/MTA, questions d'analyse. | [README A/B](README_A_B.md) · [Résultats A](resultats/Partie_1_A/) |
-| **B** | Audit des schémas, valeurs manquantes, doublons, anomalies et sensibilité. | [README A/B](README_A_B.md) · [Résultats B](resultats/Partie_2_B/) |
-| **C** | Mapping, harmonisation, règles de nettoyage et modèle cible. | [README C/D](README_C_D.md) · [Résultats C](resultats/Partie_3_C/) |
-| **D** | Architecture ELT, matérialisation, lignage et comparaison des approches. | [README C/D](README_C_D.md) · [Résultats D](resultats/Partie_4_D/) |
-| **E** | Exécution, qualité avant/après, analyses Q1–Q6 et comparaison TLC. | [README E](README_E.md) · [Résultats E](resultats/Partie_5_E/) |
-| **F** | Détection d'anomalies par Isolation Forest et protocole d'évaluation. | [README F/G](README_F_G.md) · [Résultats F](resultats/Partie_6_F/) |
-| **G** | Éthique, confidentialité, k-anonymat et passage à l'échelle. | [README F/G](README_F_G.md) · [Résultats G](resultats/Partie_7_G/) |
+| **A** | Cadrage, sources TLC/MTA, questions d'analyse. | [Résultats A](resultats/Partie_1_A/) |
+| **B** | Audit des schémas, valeurs manquantes, doublons, anomalies et sensibilité. | [Résultats B](resultats/Partie_2_B/) |
+| **C** | Mapping, harmonisation, règles de nettoyage et modèle cible. | [Résultats C](resultats/Partie_3_C/) |
+| **D** | Architecture ELT, matérialisation, lignage et comparaison des approches. | [Résultats D](resultats/Partie_4_D/) |
+| **E** | Exécution, qualité avant/après, analyses Q1–Q6 et comparaison TLC. | [Résultats E](resultats/Partie_5_E/) |
+| **F** | Détection d'anomalies par Isolation Forest et protocole d'évaluation. | [Résultats F](resultats/Partie_6_F/) |
+| **G** | Éthique, confidentialité, k-anonymat et passage à l'échelle. | [Résultats G](resultats/Partie_7_G/) |
 
 ### Questions analytiques
 
@@ -145,7 +145,6 @@ python run_all.py --reutiliser-mta
 
 L'option **--reutiliser-mta** vérifie le contrôle sauvegardé des 38 zones. Pour refaire le contrôle en ligne, retirer cette option.
 
-
 ### 3. Modes d'exécution complémentaires
 
 | Commande | Utilité |
@@ -158,15 +157,6 @@ L'option **--reutiliser-mta** vérifie le contrôle sauvegardé des 38 zones. Po
 | `python src/visualiser.py` | Régénération des figures |
 
 Les dates, graines, seuils de qualité, mémoire DuckDB et paramètres IA sont définis dans [config/config.yaml](config/config.yaml).
-
-### 4. Générer le rapport PDF
-
-~~~bash
-python -m pip install -r rapport/requirements_rapport.txt
-python rapport/generer_rapport_complet.py
-~~~
-
-Le rapport est un instantané des mesures archivées. Après de nouvelles exécutions ou annotations humaines, actualiser les sections concernées avant de régénérer le document. La version Word, si ajoutée au dossier rapport/, permet la modification manuelle du journal de bord et du contenu.
 
 ## Validation, intelligence artificielle et confidentialité
 
@@ -182,11 +172,12 @@ Voir [E4 — Qualité avant/après](resultats/Partie_5_E/qualite_avant_apres.csv
 
 Isolation Forest est entraîné sur un échantillon de **100 000 courses**, avec une graine fixée (42). Le protocole prévoit **300 cas**, dont **50 communs** à deux annotateurs humains indépendants.
 
+> **Attention.** Cette annotation humaine n'a pas encore été faite. Les étiquettes actuelles du dossier `annotations/` ont été simulées par une IA générative. Les scores ci-dessous sont donc exploratoires.
+
 | Méthode | Précision | Rappel | F1-score |
 |---|---:|---:|---:|
 | Règles métier | 0,9032 | 0,8000 | 0,8485 |
 | Isolation Forest | 0,3830 | 0,5143 | 0,4390 |
-
 
 Sources : [F_evaluation.json](resultats/Partie_6_F/F_evaluation.json), [F_modele.json](resultats/Partie_6_F/F_modele.json).
 
@@ -200,14 +191,13 @@ La sortie [G3_publication.csv](resultats/Partie_7_G/G3_publication.csv) contient
 
 ~~~text
 NYC_TLC/
-├── annotations/                 # F — Protocole et annotations
+├── annotations/                 # F — Cas et étiquettes (simulées)
 ├── config/                      # Paramètres centralisés
 ├── data/                        # Données locales (hors Git)
 ├── docs/
 │   ├── schemas/                 # Schémas conceptuel, cible et flux
-│
 │   └── sources.csv
-├── rapport/                     # Rapport complet 
+├── Rapport/                     # Rapport complet
 ├── reference/                   # Résultats historiques de référence
 ├── resultats/
 │   ├── Partie_1_A/
@@ -221,25 +211,15 @@ NYC_TLC/
 ├── src/                         # Scripts Python
 ├── tests/                       # Tests automatisés
 ├── README.md
-├── README_A_B.md
-├── README_C_D.md
-├── README_E.md
-├── README_F_G.md
-├── STRUCTURE_PROJET.md
-├── RAPPORT_VALIDATION.md
 ├── requirements.txt
 └── run_all.py                   # Point d'entrée unique
 ~~~
 
-
 ## Documentation et livrables
 
-- [Rapport technique complet A–G (PDF)](rapport/Rapport_Complet_NYC_TLC_A_G.pdf) — 20 pages techniques et 4 pages d'annexes.
-- [Rapport original C–D](rapport/Rapport_CD_NYC_TLC.pdf).
-- [Rapport E–F–G corrigé](rapport/Rapport_EFG_NYC_TLC_corrige.pdf).
-- [Annexe de gestion et journal de bord](rapport/ANNEXE_GESTION.md).
-- [Structure détaillée des fichiers](STRUCTURE_PROJET.md).
-- [Rapport de validation technique](RAPPORT_VALIDATION.md).
+- [Rapport technique complet A–G (PDF)](Rapport/Rapport_Final_NYC_TLC_A_G.pdf) — 20 pages techniques et 4 pages d'annexes, avec le journal de bord.
+- [Requêtes SQL des six questions](sql/questions_A4_E5.sql).
+- [Sources des données et empreintes](docs/sources.csv).
 
 ## Sources officielles et réutilisation
 
@@ -249,17 +229,16 @@ NYC_TLC/
 - [MTA — Central Business District Taxi Zones](https://data.ny.gov/d/yfdc-w5jh).
 - [NYC Open Data — FAQ](https://www.nyc.gov/opendata/get-started/FAQs).
 
-
 ## Équipe et état de validation
 
-Contributions documentées :
+| Membre | Sections | Tâches réalisées |
+|---|---|---|
+| **Bakar Lareibiya Amar** | A et B | Cadrage, sources, questions, audit, analyse de sensibilité ; relecture et correction du rapport final |
+| **Attouf Sara** | C et D | Modèle cible, mapping, règles, architecture et comparaisons de temps |
+| **Ghizlane Afailal Trebak** | E | Pipeline, reproductibilité, qualité, réponses Q1 à Q6 et comparaison TLC |
+| **Achraf El Boumashouli** | F et G | Détection d'anomalies, vie privée, minimisation et évolutions ; assemblage du dépôt |
 
-- **Bakar Lareibiya Amar** — sections A et B.
-- **Attouf Sara** — sections C et D.
-- **ACHRAF EL BOUMASHOULI** — sections E.
-- **GHIZLANE AFAILAL TREBAK** — sections F et G.
 
-L'IA générative a assisté les tests techniques et la rédaction. Les annotations simulées sont conservées séparément et ne remplacent pas la validation humaine.
 
 ---
 
